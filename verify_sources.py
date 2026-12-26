@@ -20,7 +20,7 @@ import json
 import os
 import sys
 
-EVIDENCE_DIRS = ("node_modules", "target", "dist", "__pycache__", "verifier_logs", ".vite", ".idea")
+EVIDENCE_DIRS = (".git", "node_modules", "target", "dist", "__pycache__", "verifier_logs", ".vite", ".idea")
 EVIDENCE_SUFFIX = (".log", ".pyc")
 # 自引用豁免：这个校验脚本的输出文件自己在 evidence/ 里，不可能在生成清单时已存在
 SELF_REF = "evidence/verify_sources.txt"
@@ -101,7 +101,7 @@ def main():
     # 4) 备提交目录不得残留
     for dirpath, dirnames, _ in os.walk(root):
         for d in list(dirnames):
-            if d in EVIDENCE_DIRS:
+            if d in EVIDENCE_DIRS and d != ".git":
                 rel = os.path.relpath(os.path.join(dirpath, d), root).replace(os.sep, "/")
                 errors.append("残留构建/缓存目录：%s/" % rel)
 

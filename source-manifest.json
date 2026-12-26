@@ -1,1638 +1,1645 @@
 {
- "schema": "source-manifest/1",
- "task_id": "19130",
- "title": "社区维修工单调度台（Vue 3 + Spring Boot · 跨端适配）四态交付包",
- "generated_at": "2026-12-26T21:39:01+08:00",
- "file_count": 270,
- "total_bytes": 865233,
- "excluded": [
-  "node_modules/",
-  "target/",
-  "dist/",
-  "__pycache__/",
-  "*.log",
-  "evidence/verify_sources.txt"
- ],
- "files": [
-  {
-   "path": ".gitignore",
-   "role": "meta",
-   "bytes": 98,
-   "sha256": "11789edb942d05003dda161bd3ce7071f05b8f09cfb9c449f5a7be5c0debe4ce"
-  },
-  {
-   "path": "01_requirement/需求说明.md",
-   "role": "requirement",
-   "bytes": 13215,
-   "sha256": "5f7883a22cb379699ced27cf1a08b43b4fe977461225b5d0f68e28c207f0be0d"
-  },
-  {
-   "path": "02_starter/backend/pom.xml",
-   "role": "starter",
-   "bytes": 1404,
-   "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
-   "role": "starter",
-   "bytes": 327,
-   "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
-   "role": "starter",
-   "bytes": 598,
-   "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/db/Database.java",
-   "role": "starter",
-   "bytes": 6168,
-   "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
-   "role": "starter",
-   "bytes": 481,
-   "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
-   "role": "starter",
-   "bytes": 563,
-   "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
-   "role": "starter",
-   "bytes": 4119,
-   "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
-   "role": "starter",
-   "bytes": 828,
-   "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
-   "role": "starter",
-   "bytes": 725,
-   "sha256": "5eeec06900eb0ddc570b81222dff66c4458aff52737ee6fc1ada6c7cc084628c"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/service/StatsService.java",
-   "role": "starter",
-   "bytes": 1807,
-   "sha256": "4c3a3a76b78e76071f63ff07d5876472bd07878d15c1d551ddc4e82fb21404dd"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
-   "role": "starter",
-   "bytes": 3761,
-   "sha256": "a459e47196cd1e36ca35cbdc65b7142ebc07a63a62dd531d5de5ae408b6c8fef"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/web/ApiException.java",
-   "role": "starter",
-   "bytes": 584,
-   "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
-   "role": "starter",
-   "bytes": 2036,
-   "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
-  },
-  {
-   "path": "02_starter/backend/src/main/java/com/example/dispatch/web/TicketController.java",
-   "role": "starter",
-   "bytes": 6359,
-   "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
-  },
-  {
-   "path": "02_starter/backend/src/main/resources/application.properties",
-   "role": "starter",
-   "bytes": 112,
-   "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
-  },
-  {
-   "path": "02_starter/frontend/index.html",
-   "role": "starter",
-   "bytes": 288,
-   "sha256": "0ac5fa51d323a7b2285b8623ea764d9206b8a23840924487b19cdec37a60c00d"
-  },
-  {
-   "path": "02_starter/frontend/package-lock.json",
-   "role": "starter",
-   "bytes": 39872,
-   "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
-  },
-  {
-   "path": "02_starter/frontend/package.json",
-   "role": "starter",
-   "bytes": 335,
-   "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
-  },
-  {
-   "path": "02_starter/frontend/src/App.vue",
-   "role": "starter",
-   "bytes": 5253,
-   "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
-  },
-  {
-   "path": "02_starter/frontend/src/api/client.js",
-   "role": "starter",
-   "bytes": 741,
-   "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
-  },
-  {
-   "path": "02_starter/frontend/src/components/FilterToolbar.vue",
-   "role": "starter",
-   "bytes": 2194,
-   "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
-  },
-  {
-   "path": "02_starter/frontend/src/components/Pager.vue",
-   "role": "starter",
-   "bytes": 883,
-   "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
-  },
-  {
-   "path": "02_starter/frontend/src/components/StatsCards.vue",
-   "role": "starter",
-   "bytes": 1054,
-   "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
-  },
-  {
-   "path": "02_starter/frontend/src/components/TicketDetail.vue",
-   "role": "starter",
-   "bytes": 2876,
-   "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
-  },
-  {
-   "path": "02_starter/frontend/src/components/TicketTable.vue",
-   "role": "starter",
-   "bytes": 1439,
-   "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
-  },
-  {
-   "path": "02_starter/frontend/src/lib/errors.js",
-   "role": "starter",
-   "bytes": 254,
-   "sha256": "8fdbad7568e1677aef89160f57486fc1e13fd4d15299ad6dfc5f89d0245c5a53"
-  },
-  {
-   "path": "02_starter/frontend/src/lib/labels.js",
-   "role": "starter",
-   "bytes": 331,
-   "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
-  },
-  {
-   "path": "02_starter/frontend/src/lib/pagination.js",
-   "role": "starter",
-   "bytes": 420,
-   "sha256": "f797a8e91d465b80fc621a001970825bb6b08ad77904c3c5cb89cfb590744310"
-  },
-  {
-   "path": "02_starter/frontend/src/main.js",
-   "role": "starter",
-   "bytes": 209,
-   "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
-  },
-  {
-   "path": "02_starter/frontend/src/styles/base.css",
-   "role": "starter",
-   "bytes": 3942,
-   "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
-  },
-  {
-   "path": "02_starter/frontend/src/styles/layout.css",
-   "role": "starter",
-   "bytes": 481,
-   "sha256": "d37ed8a59356d88ea599a8c8a4c9939e509f0ab4b9e3c7ce300ebdd9cb387d95"
-  },
-  {
-   "path": "02_starter/frontend/src/styles/toolbar.css",
-   "role": "starter",
-   "bytes": 303,
-   "sha256": "05d840fc0bde1b86d91fdb86b9cf1c9f7853b5ef7de439ce6f34f831928116e8"
-  },
-  {
-   "path": "02_starter/frontend/src/styles/typography.css",
-   "role": "starter",
-   "bytes": 205,
-   "sha256": "2be8d5b08516ffb1e4b11a54a641384b2da06fe97dceffa928478b0ae4025182"
-  },
-  {
-   "path": "02_starter/frontend/vite.config.js",
-   "role": "starter",
-   "bytes": 268,
-   "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
-  },
-  {
-   "path": "03_reference/CHANGES.md",
-   "role": "reference",
-   "bytes": 3765,
-   "sha256": "68f289d13e0623799a6925918ac77d63a6be3b6a34dc807761c3d24fdad82f8b"
-  },
-  {
-   "path": "03_reference/backend/pom.xml",
-   "role": "reference",
-   "bytes": 1404,
-   "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
-   "role": "reference",
-   "bytes": 327,
-   "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
-   "role": "reference",
-   "bytes": 598,
-   "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/db/Database.java",
-   "role": "reference",
-   "bytes": 6168,
-   "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
-   "role": "reference",
-   "bytes": 481,
-   "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
-   "role": "reference",
-   "bytes": 563,
-   "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
-   "role": "reference",
-   "bytes": 4119,
-   "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
-   "role": "reference",
-   "bytes": 828,
-   "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
-   "role": "reference",
-   "bytes": 1665,
-   "sha256": "c1f57f98dd21279bed8ad6fabe4b9255a6905b67c4384ac195dc4944f6c92b07"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/service/StatsService.java",
-   "role": "reference",
-   "bytes": 1549,
-   "sha256": "06b95ee7b2d26b44c3a1dc2d8934a87aefff53d6d19eae3eb64a787757a38af5"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
-   "role": "reference",
-   "bytes": 3953,
-   "sha256": "85a9d9ce77d95ee5a56b85ad28bfce64d449ba91293c843fed7740dd59329e40"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/web/ApiException.java",
-   "role": "reference",
-   "bytes": 584,
-   "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
-   "role": "reference",
-   "bytes": 2036,
-   "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
-  },
-  {
-   "path": "03_reference/backend/src/main/java/com/example/dispatch/web/TicketController.java",
-   "role": "reference",
-   "bytes": 6359,
-   "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
-  },
-  {
-   "path": "03_reference/backend/src/main/resources/application.properties",
-   "role": "reference",
-   "bytes": 112,
-   "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
-  },
-  {
-   "path": "03_reference/frontend/index.html",
-   "role": "reference",
-   "bytes": 313,
-   "sha256": "8f684bba30edd04b7a6e1c36c12eedd796ecea54ac48b7591549c8300063fb7b"
-  },
-  {
-   "path": "03_reference/frontend/package-lock.json",
-   "role": "reference",
-   "bytes": 39872,
-   "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
-  },
-  {
-   "path": "03_reference/frontend/package.json",
-   "role": "reference",
-   "bytes": 335,
-   "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
-  },
-  {
-   "path": "03_reference/frontend/src/App.vue",
-   "role": "reference",
-   "bytes": 5253,
-   "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
-  },
-  {
-   "path": "03_reference/frontend/src/api/client.js",
-   "role": "reference",
-   "bytes": 741,
-   "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
-  },
-  {
-   "path": "03_reference/frontend/src/components/FilterToolbar.vue",
-   "role": "reference",
-   "bytes": 2194,
-   "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
-  },
-  {
-   "path": "03_reference/frontend/src/components/Pager.vue",
-   "role": "reference",
-   "bytes": 883,
-   "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
-  },
-  {
-   "path": "03_reference/frontend/src/components/StatsCards.vue",
-   "role": "reference",
-   "bytes": 1054,
-   "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
-  },
-  {
-   "path": "03_reference/frontend/src/components/TicketDetail.vue",
-   "role": "reference",
-   "bytes": 2876,
-   "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
-  },
-  {
-   "path": "03_reference/frontend/src/components/TicketTable.vue",
-   "role": "reference",
-   "bytes": 1439,
-   "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
-  },
-  {
-   "path": "03_reference/frontend/src/lib/errors.js",
-   "role": "reference",
-   "bytes": 927,
-   "sha256": "65503747a847677b494ec8b969ed0a73a240d9090207631b530a7cdb6f2a71b5"
-  },
-  {
-   "path": "03_reference/frontend/src/lib/labels.js",
-   "role": "reference",
-   "bytes": 331,
-   "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
-  },
-  {
-   "path": "03_reference/frontend/src/lib/pagination.js",
-   "role": "reference",
-   "bytes": 472,
-   "sha256": "c18928a2032ff40379bfeb73605ea597cc333cb7ec278a840a8f2d3b261e46d9"
-  },
-  {
-   "path": "03_reference/frontend/src/main.js",
-   "role": "reference",
-   "bytes": 209,
-   "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
-  },
-  {
-   "path": "03_reference/frontend/src/styles/base.css",
-   "role": "reference",
-   "bytes": 3942,
-   "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
-  },
-  {
-   "path": "03_reference/frontend/src/styles/layout.css",
-   "role": "reference",
-   "bytes": 901,
-   "sha256": "61ef545fb718c7c798b14a0623e8d6b15089eb9bc7df3b8b2469b2a7459e7923"
-  },
-  {
-   "path": "03_reference/frontend/src/styles/toolbar.css",
-   "role": "reference",
-   "bytes": 270,
-   "sha256": "dcd109e1ed5c94f5ae08977f5bc56e8ab9356982e5c473ababaff24f27336dba"
-  },
-  {
-   "path": "03_reference/frontend/src/styles/typography.css",
-   "role": "reference",
-   "bytes": 204,
-   "sha256": "05cd65f4fcf09d85e324b7507002233b35039769767d9681d2b623b35fc97596"
-  },
-  {
-   "path": "03_reference/frontend/vite.config.js",
-   "role": "reference",
-   "bytes": 268,
-   "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
-  },
-  {
-   "path": "04_verifier/helpers.py",
-   "role": "verifier",
-   "bytes": 11496,
-   "sha256": "5450be6839a5570c83937fe67915a8e3c2631cdb977540c243eb3a8dd22e98f4"
-  },
-  {
-   "path": "04_verifier/rubric.md",
-   "role": "verifier",
-   "bytes": 13133,
-   "sha256": "4402f71baedec450eca5885afc85fe7e1e182c498407a5afd86d499d09a616a3"
-  },
-  {
-   "path": "04_verifier/verifier.py",
-   "role": "verifier",
-   "bytes": 7361,
-   "sha256": "e810446be5319faa3f3cd20ffceec7b1ce9f96553a0000f71a478e8ce8cb1a13"
-  },
-  {
-   "path": "04_verifier/verifier_api.py",
-   "role": "verifier",
-   "bytes": 23277,
-   "sha256": "d71425840e851f5c62f494477b7f704204f0e91963c7a52788af0f4d4d3ac5aa"
-  },
-  {
-   "path": "04_verifier/verifier_ui.py",
-   "role": "verifier",
-   "bytes": 18150,
-   "sha256": "78e3b01a54ff006c569b0d5000ff4a7a079d8f6726e9cac0f968f2790180beca"
-  },
-  {
-   "path": "05_license/LICENSE",
-   "role": "license",
-   "bytes": 1121,
-   "sha256": "1a437ccb1fc94ee01135c85e54e8aa56c0469ac966919b3adf50898bd754944d"
-  },
-  {
-   "path": "05_license/来源说明.md",
-   "role": "license",
-   "bytes": 2351,
-   "sha256": "20cff80b9317d5066bb630b9b3951e5caa53104d4554ed3b2fdaa963be38fe9a"
-  },
-  {
-   "path": "README.md",
-   "role": "meta",
-   "bytes": 6995,
-   "sha256": "b6376168ec121a29aa72fd85d15af502b67442f4e78626a478d5bad9f4d1480a"
-  },
-  {
-   "path": "RUN_LOG.md",
-   "role": "meta",
-   "bytes": 12915,
-   "sha256": "6a654168c7bed7513971ddcb9d4a5da01879df7a45bc7ed2c5f0a6f9857b00d5"
-  },
-  {
-   "path": "evidence/round2/verifier_alt1.txt",
-   "role": "evidence",
-   "bytes": 5928,
-   "sha256": "2770c8977f566cfe333416560f2e91ac1299306e6becfa5bf56626d902c35184"
-  },
-  {
-   "path": "evidence/round2/verifier_alt2.txt",
-   "role": "evidence",
-   "bytes": 5928,
-   "sha256": "3e67b8e4f9104b7618dfd77cb3abb3c6aa1222f9424fa91fb188f89c346ef448"
-  },
-  {
-   "path": "evidence/round2/verifier_alt3.txt",
-   "role": "evidence",
-   "bytes": 5928,
-   "sha256": "fb33c7239bd5b8ad2a70869a943695d2a9736b11f74747c6e0a0cb5ebbe0d6c1"
-  },
-  {
-   "path": "evidence/round2/verifier_m1.txt",
-   "role": "evidence",
-   "bytes": 6389,
-   "sha256": "7b14a3851af90d71f5367bae7a69bb283a2f5e3acf46ef6b1b7d272135cd5af7"
-  },
-  {
-   "path": "evidence/round2/verifier_m2.txt",
-   "role": "evidence",
-   "bytes": 6242,
-   "sha256": "953c736605821197b40029c8c39130f967b7713ff78dedb0afbbe81e0700c331"
-  },
-  {
-   "path": "evidence/round2/verifier_reference.txt",
-   "role": "evidence",
-   "bytes": 5928,
-   "sha256": "2ae608e6e06f215775bae4eb21cfaa2e6e61d9be4840d0dbc54ce624a26f210e"
-  },
-  {
-   "path": "evidence/round2/verifier_starter.txt",
-   "role": "evidence",
-   "bytes": 8326,
-   "sha256": "7872390ad46b0c5cce62de3951764619e4420fb8ea8b143a7a73bd0884b90a5b"
-  },
-  {
-   "path": "evidence/verifier_alt1.txt",
-   "role": "evidence",
-   "bytes": 5928,
-   "sha256": "50595abb5e93e1d52f2f43967616310d693f5ff59ddb2e287a638e30f34fc81d"
-  },
-  {
-   "path": "evidence/verifier_alt2.txt",
-   "role": "evidence",
-   "bytes": 5928,
-   "sha256": "193252823c639fb7f6e292256b1e3f5e0f881f543fc0bb2c1fdecdf3c7a444b1"
-  },
-  {
-   "path": "evidence/verifier_alt3.txt",
-   "role": "evidence",
-   "bytes": 5928,
-   "sha256": "a94284c64f514ae5c80402625fc4d67cea62548b0a19c33f61a7e6573e465310"
-  },
-  {
-   "path": "evidence/verifier_m1.txt",
-   "role": "evidence",
-   "bytes": 6389,
-   "sha256": "165802226de78224fe93f56c376e8088851863a66fe2e79d1897234c3c565669"
-  },
-  {
-   "path": "evidence/verifier_m2.txt",
-   "role": "evidence",
-   "bytes": 6242,
-   "sha256": "f9d6f5999b994d5ce60120d12df04e9d629019f0cb839a39fb2dc0fe4315dc00"
-  },
-  {
-   "path": "evidence/verifier_reference.txt",
-   "role": "evidence",
-   "bytes": 5928,
-   "sha256": "34a4412ff55b30b70f6fbbb6f208af0f670d1d98d5a2ec1870fee89337552eb1"
-  },
-  {
-   "path": "evidence/verifier_starter.txt",
-   "role": "evidence",
-   "bytes": 8326,
-   "sha256": "aa40c4bfbd8f89fc55224ce74ed1140db6af1bf69549b172c4abab555c6f03a0"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/MUTANT.md",
-   "role": "mutant",
-   "bytes": 1503,
-   "sha256": "1948397ec99da2dc5c94c77b3eaa67c21eaf2e35d1b49cefa18973154830426b"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/pom.xml",
-   "role": "mutant",
-   "bytes": 1404,
-   "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
-   "role": "mutant",
-   "bytes": 327,
-   "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
-   "role": "mutant",
-   "bytes": 598,
-   "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/db/Database.java",
-   "role": "mutant",
-   "bytes": 6168,
-   "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
-   "role": "mutant",
-   "bytes": 481,
-   "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
-   "role": "mutant",
-   "bytes": 563,
-   "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
-   "role": "mutant",
-   "bytes": 4119,
-   "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
-   "role": "mutant",
-   "bytes": 828,
-   "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
-   "role": "mutant",
-   "bytes": 725,
-   "sha256": "5eeec06900eb0ddc570b81222dff66c4458aff52737ee6fc1ada6c7cc084628c"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/service/StatsService.java",
-   "role": "mutant",
-   "bytes": 1549,
-   "sha256": "06b95ee7b2d26b44c3a1dc2d8934a87aefff53d6d19eae3eb64a787757a38af5"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
-   "role": "mutant",
-   "bytes": 3953,
-   "sha256": "85a9d9ce77d95ee5a56b85ad28bfce64d449ba91293c843fed7740dd59329e40"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/web/ApiException.java",
-   "role": "mutant",
-   "bytes": 584,
-   "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
-   "role": "mutant",
-   "bytes": 2036,
-   "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/web/TicketController.java",
-   "role": "mutant",
-   "bytes": 6359,
-   "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/backend/src/main/resources/application.properties",
-   "role": "mutant",
-   "bytes": 112,
-   "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/index.html",
-   "role": "mutant",
-   "bytes": 313,
-   "sha256": "8f684bba30edd04b7a6e1c36c12eedd796ecea54ac48b7591549c8300063fb7b"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/package-lock.json",
-   "role": "mutant",
-   "bytes": 39872,
-   "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/package.json",
-   "role": "mutant",
-   "bytes": 335,
-   "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/App.vue",
-   "role": "mutant",
-   "bytes": 5253,
-   "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/api/client.js",
-   "role": "mutant",
-   "bytes": 741,
-   "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/components/FilterToolbar.vue",
-   "role": "mutant",
-   "bytes": 2194,
-   "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/components/Pager.vue",
-   "role": "mutant",
-   "bytes": 883,
-   "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/components/StatsCards.vue",
-   "role": "mutant",
-   "bytes": 1054,
-   "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/components/TicketDetail.vue",
-   "role": "mutant",
-   "bytes": 2876,
-   "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/components/TicketTable.vue",
-   "role": "mutant",
-   "bytes": 1439,
-   "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/lib/errors.js",
-   "role": "mutant",
-   "bytes": 927,
-   "sha256": "65503747a847677b494ec8b969ed0a73a240d9090207631b530a7cdb6f2a71b5"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/lib/labels.js",
-   "role": "mutant",
-   "bytes": 331,
-   "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/lib/pagination.js",
-   "role": "mutant",
-   "bytes": 472,
-   "sha256": "c18928a2032ff40379bfeb73605ea597cc333cb7ec278a840a8f2d3b261e46d9"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/main.js",
-   "role": "mutant",
-   "bytes": 209,
-   "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/styles/base.css",
-   "role": "mutant",
-   "bytes": 3942,
-   "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/styles/layout.css",
-   "role": "mutant",
-   "bytes": 901,
-   "sha256": "61ef545fb718c7c798b14a0623e8d6b15089eb9bc7df3b8b2469b2a7459e7923"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/styles/toolbar.css",
-   "role": "mutant",
-   "bytes": 270,
-   "sha256": "dcd109e1ed5c94f5ae08977f5bc56e8ab9356982e5c473ababaff24f27336dba"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/src/styles/typography.css",
-   "role": "mutant",
-   "bytes": 204,
-   "sha256": "05cd65f4fcf09d85e324b7507002233b35039769767d9681d2b623b35fc97596"
-  },
-  {
-   "path": "mutants/m1_no_idempotency/frontend/vite.config.js",
-   "role": "mutant",
-   "bytes": 268,
-   "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/MUTANT.md",
-   "role": "mutant",
-   "bytes": 1766,
-   "sha256": "7494eb772b529b421fb7f5fb6b8a8ed2402f3bc5a3e8e105f877b8d32c431aea"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/pom.xml",
-   "role": "mutant",
-   "bytes": 1404,
-   "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
-   "role": "mutant",
-   "bytes": 327,
-   "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
-   "role": "mutant",
-   "bytes": 598,
-   "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/db/Database.java",
-   "role": "mutant",
-   "bytes": 6168,
-   "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
-   "role": "mutant",
-   "bytes": 481,
-   "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
-   "role": "mutant",
-   "bytes": 563,
-   "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
-   "role": "mutant",
-   "bytes": 4119,
-   "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
-   "role": "mutant",
-   "bytes": 828,
-   "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
-   "role": "mutant",
-   "bytes": 1665,
-   "sha256": "c1f57f98dd21279bed8ad6fabe4b9255a6905b67c4384ac195dc4944f6c92b07"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/service/StatsService.java",
-   "role": "mutant",
-   "bytes": 1549,
-   "sha256": "06b95ee7b2d26b44c3a1dc2d8934a87aefff53d6d19eae3eb64a787757a38af5"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
-   "role": "mutant",
-   "bytes": 3953,
-   "sha256": "85a9d9ce77d95ee5a56b85ad28bfce64d449ba91293c843fed7740dd59329e40"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/web/ApiException.java",
-   "role": "mutant",
-   "bytes": 584,
-   "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
-   "role": "mutant",
-   "bytes": 2036,
-   "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/web/TicketController.java",
-   "role": "mutant",
-   "bytes": 6359,
-   "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/backend/src/main/resources/application.properties",
-   "role": "mutant",
-   "bytes": 112,
-   "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/index.html",
-   "role": "mutant",
-   "bytes": 313,
-   "sha256": "8f684bba30edd04b7a6e1c36c12eedd796ecea54ac48b7591549c8300063fb7b"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/package-lock.json",
-   "role": "mutant",
-   "bytes": 39872,
-   "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/package.json",
-   "role": "mutant",
-   "bytes": 335,
-   "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/App.vue",
-   "role": "mutant",
-   "bytes": 5253,
-   "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/api/client.js",
-   "role": "mutant",
-   "bytes": 741,
-   "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/components/FilterToolbar.vue",
-   "role": "mutant",
-   "bytes": 2194,
-   "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/components/Pager.vue",
-   "role": "mutant",
-   "bytes": 883,
-   "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/components/StatsCards.vue",
-   "role": "mutant",
-   "bytes": 1054,
-   "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/components/TicketDetail.vue",
-   "role": "mutant",
-   "bytes": 2876,
-   "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/components/TicketTable.vue",
-   "role": "mutant",
-   "bytes": 1439,
-   "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/lib/errors.js",
-   "role": "mutant",
-   "bytes": 927,
-   "sha256": "65503747a847677b494ec8b969ed0a73a240d9090207631b530a7cdb6f2a71b5"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/lib/labels.js",
-   "role": "mutant",
-   "bytes": 331,
-   "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/lib/pagination.js",
-   "role": "mutant",
-   "bytes": 472,
-   "sha256": "c18928a2032ff40379bfeb73605ea597cc333cb7ec278a840a8f2d3b261e46d9"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/main.js",
-   "role": "mutant",
-   "bytes": 209,
-   "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/styles/base.css",
-   "role": "mutant",
-   "bytes": 3942,
-   "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/styles/layout.css",
-   "role": "mutant",
-   "bytes": 481,
-   "sha256": "d37ed8a59356d88ea599a8c8a4c9939e509f0ab4b9e3c7ce300ebdd9cb387d95"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/styles/toolbar.css",
-   "role": "mutant",
-   "bytes": 270,
-   "sha256": "dcd109e1ed5c94f5ae08977f5bc56e8ab9356982e5c473ababaff24f27336dba"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/src/styles/typography.css",
-   "role": "mutant",
-   "bytes": 204,
-   "sha256": "05cd65f4fcf09d85e324b7507002233b35039769767d9681d2b623b35fc97596"
-  },
-  {
-   "path": "mutants/m2_no_breakpoints/frontend/vite.config.js",
-   "role": "mutant",
-   "bytes": 268,
-   "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
-  },
-  {
-   "path": "variants/alt_1/ALT.md",
-   "role": "variant",
-   "bytes": 1258,
-   "sha256": "acd5b6266c73543da2c20f5cecf0d89810f5b47e2f02d6a258db17872e71b752"
-  },
-  {
-   "path": "variants/alt_1/backend/pom.xml",
-   "role": "variant",
-   "bytes": 1404,
-   "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
-   "role": "variant",
-   "bytes": 327,
-   "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
-   "role": "variant",
-   "bytes": 598,
-   "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/db/Database.java",
-   "role": "variant",
-   "bytes": 6168,
-   "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
-   "role": "variant",
-   "bytes": 481,
-   "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
-   "role": "variant",
-   "bytes": 563,
-   "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
-   "role": "variant",
-   "bytes": 4119,
-   "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
-   "role": "variant",
-   "bytes": 828,
-   "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
-   "role": "variant",
-   "bytes": 1665,
-   "sha256": "c1f57f98dd21279bed8ad6fabe4b9255a6905b67c4384ac195dc4944f6c92b07"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/service/StatsService.java",
-   "role": "variant",
-   "bytes": 2088,
-   "sha256": "d3fd3e320f6cd723e966cbfc069f2fcbc4922d0c820116e2dbe1b622cd379f24"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
-   "role": "variant",
-   "bytes": 3953,
-   "sha256": "85a9d9ce77d95ee5a56b85ad28bfce64d449ba91293c843fed7740dd59329e40"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/web/ApiException.java",
-   "role": "variant",
-   "bytes": 584,
-   "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
-   "role": "variant",
-   "bytes": 2036,
-   "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/web/TicketController.java",
-   "role": "variant",
-   "bytes": 6359,
-   "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
-  },
-  {
-   "path": "variants/alt_1/backend/src/main/resources/application.properties",
-   "role": "variant",
-   "bytes": 112,
-   "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
-  },
-  {
-   "path": "variants/alt_1/frontend/index.html",
-   "role": "variant",
-   "bytes": 313,
-   "sha256": "8f684bba30edd04b7a6e1c36c12eedd796ecea54ac48b7591549c8300063fb7b"
-  },
-  {
-   "path": "variants/alt_1/frontend/package-lock.json",
-   "role": "variant",
-   "bytes": 39872,
-   "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
-  },
-  {
-   "path": "variants/alt_1/frontend/package.json",
-   "role": "variant",
-   "bytes": 335,
-   "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/App.vue",
-   "role": "variant",
-   "bytes": 5253,
-   "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/api/client.js",
-   "role": "variant",
-   "bytes": 741,
-   "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/components/FilterToolbar.vue",
-   "role": "variant",
-   "bytes": 2194,
-   "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/components/Pager.vue",
-   "role": "variant",
-   "bytes": 883,
-   "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/components/StatsCards.vue",
-   "role": "variant",
-   "bytes": 1054,
-   "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/components/TicketDetail.vue",
-   "role": "variant",
-   "bytes": 2876,
-   "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/components/TicketTable.vue",
-   "role": "variant",
-   "bytes": 1439,
-   "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/lib/errors.js",
-   "role": "variant",
-   "bytes": 927,
-   "sha256": "65503747a847677b494ec8b969ed0a73a240d9090207631b530a7cdb6f2a71b5"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/lib/labels.js",
-   "role": "variant",
-   "bytes": 331,
-   "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/lib/pagination.js",
-   "role": "variant",
-   "bytes": 545,
-   "sha256": "c6bceee83c5e1f3ed914c0a9def817b3dea588775684f85a965708ab3c93716f"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/main.js",
-   "role": "variant",
-   "bytes": 209,
-   "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/styles/base.css",
-   "role": "variant",
-   "bytes": 3942,
-   "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/styles/layout.css",
-   "role": "variant",
-   "bytes": 901,
-   "sha256": "61ef545fb718c7c798b14a0623e8d6b15089eb9bc7df3b8b2469b2a7459e7923"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/styles/toolbar.css",
-   "role": "variant",
-   "bytes": 270,
-   "sha256": "dcd109e1ed5c94f5ae08977f5bc56e8ab9356982e5c473ababaff24f27336dba"
-  },
-  {
-   "path": "variants/alt_1/frontend/src/styles/typography.css",
-   "role": "variant",
-   "bytes": 204,
-   "sha256": "05cd65f4fcf09d85e324b7507002233b35039769767d9681d2b623b35fc97596"
-  },
-  {
-   "path": "variants/alt_1/frontend/vite.config.js",
-   "role": "variant",
-   "bytes": 268,
-   "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
-  },
-  {
-   "path": "variants/alt_2/ALT.md",
-   "role": "variant",
-   "bytes": 1467,
-   "sha256": "fd0a285c7ac18f7ed911e7002a8ec788a90740a6512101a65ef790806d614d10"
-  },
-  {
-   "path": "variants/alt_2/backend/pom.xml",
-   "role": "variant",
-   "bytes": 1404,
-   "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
-   "role": "variant",
-   "bytes": 327,
-   "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
-   "role": "variant",
-   "bytes": 598,
-   "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/db/Database.java",
-   "role": "variant",
-   "bytes": 6168,
-   "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
-   "role": "variant",
-   "bytes": 481,
-   "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
-   "role": "variant",
-   "bytes": 563,
-   "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
-   "role": "variant",
-   "bytes": 4119,
-   "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
-   "role": "variant",
-   "bytes": 828,
-   "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
-   "role": "variant",
-   "bytes": 1665,
-   "sha256": "c1f57f98dd21279bed8ad6fabe4b9255a6905b67c4384ac195dc4944f6c92b07"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/service/StatsService.java",
-   "role": "variant",
-   "bytes": 1549,
-   "sha256": "06b95ee7b2d26b44c3a1dc2d8934a87aefff53d6d19eae3eb64a787757a38af5"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
-   "role": "variant",
-   "bytes": 3926,
-   "sha256": "b7b7de21168c4d51c5d8815c9c893527abe1dacb5a3c8a01df27fa558032c6ee"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/web/ApiException.java",
-   "role": "variant",
-   "bytes": 584,
-   "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
-   "role": "variant",
-   "bytes": 2036,
-   "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/web/TicketController.java",
-   "role": "variant",
-   "bytes": 6359,
-   "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
-  },
-  {
-   "path": "variants/alt_2/backend/src/main/resources/application.properties",
-   "role": "variant",
-   "bytes": 112,
-   "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
-  },
-  {
-   "path": "variants/alt_2/frontend/index.html",
-   "role": "variant",
-   "bytes": 313,
-   "sha256": "8f684bba30edd04b7a6e1c36c12eedd796ecea54ac48b7591549c8300063fb7b"
-  },
-  {
-   "path": "variants/alt_2/frontend/package-lock.json",
-   "role": "variant",
-   "bytes": 39872,
-   "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
-  },
-  {
-   "path": "variants/alt_2/frontend/package.json",
-   "role": "variant",
-   "bytes": 335,
-   "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/App.vue",
-   "role": "variant",
-   "bytes": 5253,
-   "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/api/client.js",
-   "role": "variant",
-   "bytes": 741,
-   "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/components/FilterToolbar.vue",
-   "role": "variant",
-   "bytes": 2194,
-   "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/components/Pager.vue",
-   "role": "variant",
-   "bytes": 883,
-   "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/components/StatsCards.vue",
-   "role": "variant",
-   "bytes": 1054,
-   "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/components/TicketDetail.vue",
-   "role": "variant",
-   "bytes": 2876,
-   "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/components/TicketTable.vue",
-   "role": "variant",
-   "bytes": 1439,
-   "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/lib/errors.js",
-   "role": "variant",
-   "bytes": 902,
-   "sha256": "ac59f6bb018bc410de5e5443486364854438113a6f3a7689dcb99dd4b83b2358"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/lib/labels.js",
-   "role": "variant",
-   "bytes": 331,
-   "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/lib/pagination.js",
-   "role": "variant",
-   "bytes": 472,
-   "sha256": "c18928a2032ff40379bfeb73605ea597cc333cb7ec278a840a8f2d3b261e46d9"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/main.js",
-   "role": "variant",
-   "bytes": 209,
-   "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/styles/base.css",
-   "role": "variant",
-   "bytes": 3942,
-   "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/styles/layout.css",
-   "role": "variant",
-   "bytes": 901,
-   "sha256": "61ef545fb718c7c798b14a0623e8d6b15089eb9bc7df3b8b2469b2a7459e7923"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/styles/toolbar.css",
-   "role": "variant",
-   "bytes": 270,
-   "sha256": "dcd109e1ed5c94f5ae08977f5bc56e8ab9356982e5c473ababaff24f27336dba"
-  },
-  {
-   "path": "variants/alt_2/frontend/src/styles/typography.css",
-   "role": "variant",
-   "bytes": 204,
-   "sha256": "05cd65f4fcf09d85e324b7507002233b35039769767d9681d2b623b35fc97596"
-  },
-  {
-   "path": "variants/alt_2/frontend/vite.config.js",
-   "role": "variant",
-   "bytes": 268,
-   "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
-  },
-  {
-   "path": "variants/alt_3/ALT.md",
-   "role": "variant",
-   "bytes": 1326,
-   "sha256": "f2b8cf2e427a42b0b30cdcfc79cfc210f4f0458784af1ce39d7416eb46396944"
-  },
-  {
-   "path": "variants/alt_3/backend/pom.xml",
-   "role": "variant",
-   "bytes": 1404,
-   "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
-   "role": "variant",
-   "bytes": 327,
-   "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
-   "role": "variant",
-   "bytes": 598,
-   "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/db/Database.java",
-   "role": "variant",
-   "bytes": 6168,
-   "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
-   "role": "variant",
-   "bytes": 481,
-   "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
-   "role": "variant",
-   "bytes": 563,
-   "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
-   "role": "variant",
-   "bytes": 4119,
-   "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
-   "role": "variant",
-   "bytes": 828,
-   "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
-   "role": "variant",
-   "bytes": 1665,
-   "sha256": "c1f57f98dd21279bed8ad6fabe4b9255a6905b67c4384ac195dc4944f6c92b07"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/service/StatsService.java",
-   "role": "variant",
-   "bytes": 1549,
-   "sha256": "06b95ee7b2d26b44c3a1dc2d8934a87aefff53d6d19eae3eb64a787757a38af5"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
-   "role": "variant",
-   "bytes": 3953,
-   "sha256": "85a9d9ce77d95ee5a56b85ad28bfce64d449ba91293c843fed7740dd59329e40"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/web/ApiException.java",
-   "role": "variant",
-   "bytes": 584,
-   "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
-   "role": "variant",
-   "bytes": 2036,
-   "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/web/TicketController.java",
-   "role": "variant",
-   "bytes": 6359,
-   "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
-  },
-  {
-   "path": "variants/alt_3/backend/src/main/resources/application.properties",
-   "role": "variant",
-   "bytes": 112,
-   "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
-  },
-  {
-   "path": "variants/alt_3/frontend/index.html",
-   "role": "variant",
-   "bytes": 313,
-   "sha256": "8f684bba30edd04b7a6e1c36c12eedd796ecea54ac48b7591549c8300063fb7b"
-  },
-  {
-   "path": "variants/alt_3/frontend/package-lock.json",
-   "role": "variant",
-   "bytes": 39872,
-   "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
-  },
-  {
-   "path": "variants/alt_3/frontend/package.json",
-   "role": "variant",
-   "bytes": 335,
-   "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/App.vue",
-   "role": "variant",
-   "bytes": 5253,
-   "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/api/client.js",
-   "role": "variant",
-   "bytes": 741,
-   "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/components/FilterToolbar.vue",
-   "role": "variant",
-   "bytes": 2194,
-   "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/components/Pager.vue",
-   "role": "variant",
-   "bytes": 883,
-   "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/components/StatsCards.vue",
-   "role": "variant",
-   "bytes": 1054,
-   "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/components/TicketDetail.vue",
-   "role": "variant",
-   "bytes": 2876,
-   "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/components/TicketTable.vue",
-   "role": "variant",
-   "bytes": 1439,
-   "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/lib/errors.js",
-   "role": "variant",
-   "bytes": 927,
-   "sha256": "65503747a847677b494ec8b969ed0a73a240d9090207631b530a7cdb6f2a71b5"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/lib/labels.js",
-   "role": "variant",
-   "bytes": 331,
-   "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/lib/pagination.js",
-   "role": "variant",
-   "bytes": 472,
-   "sha256": "c18928a2032ff40379bfeb73605ea597cc333cb7ec278a840a8f2d3b261e46d9"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/main.js",
-   "role": "variant",
-   "bytes": 209,
-   "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/styles/base.css",
-   "role": "variant",
-   "bytes": 3942,
-   "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/styles/layout.css",
-   "role": "variant",
-   "bytes": 1217,
-   "sha256": "32ab52d4d36dacfae7c6d92c3820b67ccc4f84e373afa505e2b28a9f95b94e34"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/styles/toolbar.css",
-   "role": "variant",
-   "bytes": 270,
-   "sha256": "dcd109e1ed5c94f5ae08977f5bc56e8ab9356982e5c473ababaff24f27336dba"
-  },
-  {
-   "path": "variants/alt_3/frontend/src/styles/typography.css",
-   "role": "variant",
-   "bytes": 204,
-   "sha256": "05cd65f4fcf09d85e324b7507002233b35039769767d9681d2b623b35fc97596"
-  },
-  {
-   "path": "variants/alt_3/frontend/vite.config.js",
-   "role": "variant",
-   "bytes": 268,
-   "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
-  },
-  {
-   "path": "verify_sources.py",
-   "role": "meta",
-   "bytes": 4582,
-   "sha256": "c63a07e889f37d3c4df1756d17930e99efe946743b7ed812e362ca948e700631"
-  }
- ]
+  "schema": "source-manifest/1",
+  "task_id": "19130",
+  "title": "社区维修工单调度台（Vue 3 + Spring Boot · 跨端适配）四态交付包",
+  "generated_at": "2026-12-26T21:55:13+08:00",
+  "file_count": 271,
+  "total_bytes": 867085,
+  "excluded": [
+    "node_modules/",
+    "target/",
+    "dist/",
+    "__pycache__/",
+    "*.log",
+    "evidence/verify_sources.txt",
+    ".git"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "role": "meta",
+      "bytes": 98,
+      "sha256": "11789edb942d05003dda161bd3ce7071f05b8f09cfb9c449f5a7be5c0debe4ce"
+    },
+    {
+      "path": "01_requirement/需求说明.md",
+      "role": "requirement",
+      "bytes": 13215,
+      "sha256": "5f7883a22cb379699ced27cf1a08b43b4fe977461225b5d0f68e28c207f0be0d"
+    },
+    {
+      "path": "02_starter/backend/pom.xml",
+      "role": "starter",
+      "bytes": 1404,
+      "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
+      "role": "starter",
+      "bytes": 327,
+      "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
+      "role": "starter",
+      "bytes": 598,
+      "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/db/Database.java",
+      "role": "starter",
+      "bytes": 6168,
+      "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
+      "role": "starter",
+      "bytes": 481,
+      "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
+      "role": "starter",
+      "bytes": 563,
+      "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
+      "role": "starter",
+      "bytes": 4119,
+      "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
+      "role": "starter",
+      "bytes": 828,
+      "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
+      "role": "starter",
+      "bytes": 725,
+      "sha256": "5eeec06900eb0ddc570b81222dff66c4458aff52737ee6fc1ada6c7cc084628c"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/service/StatsService.java",
+      "role": "starter",
+      "bytes": 1807,
+      "sha256": "4c3a3a76b78e76071f63ff07d5876472bd07878d15c1d551ddc4e82fb21404dd"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
+      "role": "starter",
+      "bytes": 3761,
+      "sha256": "a459e47196cd1e36ca35cbdc65b7142ebc07a63a62dd531d5de5ae408b6c8fef"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/web/ApiException.java",
+      "role": "starter",
+      "bytes": 584,
+      "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
+      "role": "starter",
+      "bytes": 2036,
+      "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
+    },
+    {
+      "path": "02_starter/backend/src/main/java/com/example/dispatch/web/TicketController.java",
+      "role": "starter",
+      "bytes": 6359,
+      "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
+    },
+    {
+      "path": "02_starter/backend/src/main/resources/application.properties",
+      "role": "starter",
+      "bytes": 112,
+      "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
+    },
+    {
+      "path": "02_starter/frontend/index.html",
+      "role": "starter",
+      "bytes": 288,
+      "sha256": "0ac5fa51d323a7b2285b8623ea764d9206b8a23840924487b19cdec37a60c00d"
+    },
+    {
+      "path": "02_starter/frontend/package-lock.json",
+      "role": "starter",
+      "bytes": 39872,
+      "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
+    },
+    {
+      "path": "02_starter/frontend/package.json",
+      "role": "starter",
+      "bytes": 335,
+      "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
+    },
+    {
+      "path": "02_starter/frontend/src/App.vue",
+      "role": "starter",
+      "bytes": 5253,
+      "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
+    },
+    {
+      "path": "02_starter/frontend/src/api/client.js",
+      "role": "starter",
+      "bytes": 741,
+      "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
+    },
+    {
+      "path": "02_starter/frontend/src/components/FilterToolbar.vue",
+      "role": "starter",
+      "bytes": 2194,
+      "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
+    },
+    {
+      "path": "02_starter/frontend/src/components/Pager.vue",
+      "role": "starter",
+      "bytes": 883,
+      "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
+    },
+    {
+      "path": "02_starter/frontend/src/components/StatsCards.vue",
+      "role": "starter",
+      "bytes": 1054,
+      "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
+    },
+    {
+      "path": "02_starter/frontend/src/components/TicketDetail.vue",
+      "role": "starter",
+      "bytes": 2876,
+      "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
+    },
+    {
+      "path": "02_starter/frontend/src/components/TicketTable.vue",
+      "role": "starter",
+      "bytes": 1439,
+      "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
+    },
+    {
+      "path": "02_starter/frontend/src/lib/errors.js",
+      "role": "starter",
+      "bytes": 254,
+      "sha256": "8fdbad7568e1677aef89160f57486fc1e13fd4d15299ad6dfc5f89d0245c5a53"
+    },
+    {
+      "path": "02_starter/frontend/src/lib/labels.js",
+      "role": "starter",
+      "bytes": 331,
+      "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
+    },
+    {
+      "path": "02_starter/frontend/src/lib/pagination.js",
+      "role": "starter",
+      "bytes": 420,
+      "sha256": "f797a8e91d465b80fc621a001970825bb6b08ad77904c3c5cb89cfb590744310"
+    },
+    {
+      "path": "02_starter/frontend/src/main.js",
+      "role": "starter",
+      "bytes": 209,
+      "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
+    },
+    {
+      "path": "02_starter/frontend/src/styles/base.css",
+      "role": "starter",
+      "bytes": 3942,
+      "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
+    },
+    {
+      "path": "02_starter/frontend/src/styles/layout.css",
+      "role": "starter",
+      "bytes": 481,
+      "sha256": "d37ed8a59356d88ea599a8c8a4c9939e509f0ab4b9e3c7ce300ebdd9cb387d95"
+    },
+    {
+      "path": "02_starter/frontend/src/styles/toolbar.css",
+      "role": "starter",
+      "bytes": 303,
+      "sha256": "05d840fc0bde1b86d91fdb86b9cf1c9f7853b5ef7de439ce6f34f831928116e8"
+    },
+    {
+      "path": "02_starter/frontend/src/styles/typography.css",
+      "role": "starter",
+      "bytes": 205,
+      "sha256": "2be8d5b08516ffb1e4b11a54a641384b2da06fe97dceffa928478b0ae4025182"
+    },
+    {
+      "path": "02_starter/frontend/vite.config.js",
+      "role": "starter",
+      "bytes": 268,
+      "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
+    },
+    {
+      "path": "03_reference/CHANGES.md",
+      "role": "reference",
+      "bytes": 3765,
+      "sha256": "68f289d13e0623799a6925918ac77d63a6be3b6a34dc807761c3d24fdad82f8b"
+    },
+    {
+      "path": "03_reference/backend/pom.xml",
+      "role": "reference",
+      "bytes": 1404,
+      "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
+      "role": "reference",
+      "bytes": 327,
+      "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
+      "role": "reference",
+      "bytes": 598,
+      "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/db/Database.java",
+      "role": "reference",
+      "bytes": 6168,
+      "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
+      "role": "reference",
+      "bytes": 481,
+      "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
+      "role": "reference",
+      "bytes": 563,
+      "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
+      "role": "reference",
+      "bytes": 4119,
+      "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
+      "role": "reference",
+      "bytes": 828,
+      "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
+      "role": "reference",
+      "bytes": 1665,
+      "sha256": "c1f57f98dd21279bed8ad6fabe4b9255a6905b67c4384ac195dc4944f6c92b07"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/service/StatsService.java",
+      "role": "reference",
+      "bytes": 1549,
+      "sha256": "06b95ee7b2d26b44c3a1dc2d8934a87aefff53d6d19eae3eb64a787757a38af5"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
+      "role": "reference",
+      "bytes": 3953,
+      "sha256": "85a9d9ce77d95ee5a56b85ad28bfce64d449ba91293c843fed7740dd59329e40"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/web/ApiException.java",
+      "role": "reference",
+      "bytes": 584,
+      "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
+      "role": "reference",
+      "bytes": 2036,
+      "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
+    },
+    {
+      "path": "03_reference/backend/src/main/java/com/example/dispatch/web/TicketController.java",
+      "role": "reference",
+      "bytes": 6359,
+      "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
+    },
+    {
+      "path": "03_reference/backend/src/main/resources/application.properties",
+      "role": "reference",
+      "bytes": 112,
+      "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
+    },
+    {
+      "path": "03_reference/frontend/index.html",
+      "role": "reference",
+      "bytes": 313,
+      "sha256": "8f684bba30edd04b7a6e1c36c12eedd796ecea54ac48b7591549c8300063fb7b"
+    },
+    {
+      "path": "03_reference/frontend/package-lock.json",
+      "role": "reference",
+      "bytes": 39872,
+      "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
+    },
+    {
+      "path": "03_reference/frontend/package.json",
+      "role": "reference",
+      "bytes": 335,
+      "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
+    },
+    {
+      "path": "03_reference/frontend/src/App.vue",
+      "role": "reference",
+      "bytes": 5253,
+      "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
+    },
+    {
+      "path": "03_reference/frontend/src/api/client.js",
+      "role": "reference",
+      "bytes": 741,
+      "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
+    },
+    {
+      "path": "03_reference/frontend/src/components/FilterToolbar.vue",
+      "role": "reference",
+      "bytes": 2194,
+      "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
+    },
+    {
+      "path": "03_reference/frontend/src/components/Pager.vue",
+      "role": "reference",
+      "bytes": 883,
+      "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
+    },
+    {
+      "path": "03_reference/frontend/src/components/StatsCards.vue",
+      "role": "reference",
+      "bytes": 1054,
+      "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
+    },
+    {
+      "path": "03_reference/frontend/src/components/TicketDetail.vue",
+      "role": "reference",
+      "bytes": 2876,
+      "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
+    },
+    {
+      "path": "03_reference/frontend/src/components/TicketTable.vue",
+      "role": "reference",
+      "bytes": 1439,
+      "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
+    },
+    {
+      "path": "03_reference/frontend/src/lib/errors.js",
+      "role": "reference",
+      "bytes": 927,
+      "sha256": "65503747a847677b494ec8b969ed0a73a240d9090207631b530a7cdb6f2a71b5"
+    },
+    {
+      "path": "03_reference/frontend/src/lib/labels.js",
+      "role": "reference",
+      "bytes": 331,
+      "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
+    },
+    {
+      "path": "03_reference/frontend/src/lib/pagination.js",
+      "role": "reference",
+      "bytes": 472,
+      "sha256": "c18928a2032ff40379bfeb73605ea597cc333cb7ec278a840a8f2d3b261e46d9"
+    },
+    {
+      "path": "03_reference/frontend/src/main.js",
+      "role": "reference",
+      "bytes": 209,
+      "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
+    },
+    {
+      "path": "03_reference/frontend/src/styles/base.css",
+      "role": "reference",
+      "bytes": 3942,
+      "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
+    },
+    {
+      "path": "03_reference/frontend/src/styles/layout.css",
+      "role": "reference",
+      "bytes": 901,
+      "sha256": "61ef545fb718c7c798b14a0623e8d6b15089eb9bc7df3b8b2469b2a7459e7923"
+    },
+    {
+      "path": "03_reference/frontend/src/styles/toolbar.css",
+      "role": "reference",
+      "bytes": 270,
+      "sha256": "dcd109e1ed5c94f5ae08977f5bc56e8ab9356982e5c473ababaff24f27336dba"
+    },
+    {
+      "path": "03_reference/frontend/src/styles/typography.css",
+      "role": "reference",
+      "bytes": 204,
+      "sha256": "05cd65f4fcf09d85e324b7507002233b35039769767d9681d2b623b35fc97596"
+    },
+    {
+      "path": "03_reference/frontend/vite.config.js",
+      "role": "reference",
+      "bytes": 268,
+      "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
+    },
+    {
+      "path": "04_verifier/helpers.py",
+      "role": "verifier",
+      "bytes": 11496,
+      "sha256": "5450be6839a5570c83937fe67915a8e3c2631cdb977540c243eb3a8dd22e98f4"
+    },
+    {
+      "path": "04_verifier/rubric.md",
+      "role": "verifier",
+      "bytes": 13133,
+      "sha256": "4402f71baedec450eca5885afc85fe7e1e182c498407a5afd86d499d09a616a3"
+    },
+    {
+      "path": "04_verifier/verifier.py",
+      "role": "verifier",
+      "bytes": 7361,
+      "sha256": "e810446be5319faa3f3cd20ffceec7b1ce9f96553a0000f71a478e8ce8cb1a13"
+    },
+    {
+      "path": "04_verifier/verifier_api.py",
+      "role": "verifier",
+      "bytes": 23277,
+      "sha256": "d71425840e851f5c62f494477b7f704204f0e91963c7a52788af0f4d4d3ac5aa"
+    },
+    {
+      "path": "04_verifier/verifier_ui.py",
+      "role": "verifier",
+      "bytes": 18150,
+      "sha256": "78e3b01a54ff006c569b0d5000ff4a7a079d8f6726e9cac0f968f2790180beca"
+    },
+    {
+      "path": "05_license/LICENSE",
+      "role": "license",
+      "bytes": 1121,
+      "sha256": "1a437ccb1fc94ee01135c85e54e8aa56c0469ac966919b3adf50898bd754944d"
+    },
+    {
+      "path": "05_license/来源说明.md",
+      "role": "license",
+      "bytes": 2351,
+      "sha256": "20cff80b9317d5066bb630b9b3951e5caa53104d4554ed3b2fdaa963be38fe9a"
+    },
+    {
+      "path": "LICENSE",
+      "role": "meta",
+      "bytes": 1069,
+      "sha256": "b591c35130fb6d24df06d2162f45b0632e10bf34c2e717fdab134a0363b413c4"
+    },
+    {
+      "path": "README.md",
+      "role": "meta",
+      "bytes": 6995,
+      "sha256": "b6376168ec121a29aa72fd85d15af502b67442f4e78626a478d5bad9f4d1480a"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "role": "meta",
+      "bytes": 13674,
+      "sha256": "ad6c0d5531d85c8fc8398cd63569766d48b9aaba3e2ab5c6ee8617da68cba5f7"
+    },
+    {
+      "path": "evidence/round2/verifier_alt1.txt",
+      "role": "evidence",
+      "bytes": 5928,
+      "sha256": "2770c8977f566cfe333416560f2e91ac1299306e6becfa5bf56626d902c35184"
+    },
+    {
+      "path": "evidence/round2/verifier_alt2.txt",
+      "role": "evidence",
+      "bytes": 5928,
+      "sha256": "3e67b8e4f9104b7618dfd77cb3abb3c6aa1222f9424fa91fb188f89c346ef448"
+    },
+    {
+      "path": "evidence/round2/verifier_alt3.txt",
+      "role": "evidence",
+      "bytes": 5928,
+      "sha256": "fb33c7239bd5b8ad2a70869a943695d2a9736b11f74747c6e0a0cb5ebbe0d6c1"
+    },
+    {
+      "path": "evidence/round2/verifier_m1.txt",
+      "role": "evidence",
+      "bytes": 6389,
+      "sha256": "7b14a3851af90d71f5367bae7a69bb283a2f5e3acf46ef6b1b7d272135cd5af7"
+    },
+    {
+      "path": "evidence/round2/verifier_m2.txt",
+      "role": "evidence",
+      "bytes": 6242,
+      "sha256": "953c736605821197b40029c8c39130f967b7713ff78dedb0afbbe81e0700c331"
+    },
+    {
+      "path": "evidence/round2/verifier_reference.txt",
+      "role": "evidence",
+      "bytes": 5928,
+      "sha256": "2ae608e6e06f215775bae4eb21cfaa2e6e61d9be4840d0dbc54ce624a26f210e"
+    },
+    {
+      "path": "evidence/round2/verifier_starter.txt",
+      "role": "evidence",
+      "bytes": 8326,
+      "sha256": "7872390ad46b0c5cce62de3951764619e4420fb8ea8b143a7a73bd0884b90a5b"
+    },
+    {
+      "path": "evidence/verifier_alt1.txt",
+      "role": "evidence",
+      "bytes": 5928,
+      "sha256": "50595abb5e93e1d52f2f43967616310d693f5ff59ddb2e287a638e30f34fc81d"
+    },
+    {
+      "path": "evidence/verifier_alt2.txt",
+      "role": "evidence",
+      "bytes": 5928,
+      "sha256": "193252823c639fb7f6e292256b1e3f5e0f881f543fc0bb2c1fdecdf3c7a444b1"
+    },
+    {
+      "path": "evidence/verifier_alt3.txt",
+      "role": "evidence",
+      "bytes": 5928,
+      "sha256": "a94284c64f514ae5c80402625fc4d67cea62548b0a19c33f61a7e6573e465310"
+    },
+    {
+      "path": "evidence/verifier_m1.txt",
+      "role": "evidence",
+      "bytes": 6389,
+      "sha256": "165802226de78224fe93f56c376e8088851863a66fe2e79d1897234c3c565669"
+    },
+    {
+      "path": "evidence/verifier_m2.txt",
+      "role": "evidence",
+      "bytes": 6242,
+      "sha256": "f9d6f5999b994d5ce60120d12df04e9d629019f0cb839a39fb2dc0fe4315dc00"
+    },
+    {
+      "path": "evidence/verifier_reference.txt",
+      "role": "evidence",
+      "bytes": 5928,
+      "sha256": "34a4412ff55b30b70f6fbbb6f208af0f670d1d98d5a2ec1870fee89337552eb1"
+    },
+    {
+      "path": "evidence/verifier_starter.txt",
+      "role": "evidence",
+      "bytes": 8326,
+      "sha256": "aa40c4bfbd8f89fc55224ce74ed1140db6af1bf69549b172c4abab555c6f03a0"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/MUTANT.md",
+      "role": "mutant",
+      "bytes": 1503,
+      "sha256": "1948397ec99da2dc5c94c77b3eaa67c21eaf2e35d1b49cefa18973154830426b"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/pom.xml",
+      "role": "mutant",
+      "bytes": 1404,
+      "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
+      "role": "mutant",
+      "bytes": 327,
+      "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
+      "role": "mutant",
+      "bytes": 598,
+      "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/db/Database.java",
+      "role": "mutant",
+      "bytes": 6168,
+      "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
+      "role": "mutant",
+      "bytes": 481,
+      "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
+      "role": "mutant",
+      "bytes": 563,
+      "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
+      "role": "mutant",
+      "bytes": 4119,
+      "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
+      "role": "mutant",
+      "bytes": 828,
+      "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
+      "role": "mutant",
+      "bytes": 725,
+      "sha256": "5eeec06900eb0ddc570b81222dff66c4458aff52737ee6fc1ada6c7cc084628c"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/service/StatsService.java",
+      "role": "mutant",
+      "bytes": 1549,
+      "sha256": "06b95ee7b2d26b44c3a1dc2d8934a87aefff53d6d19eae3eb64a787757a38af5"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
+      "role": "mutant",
+      "bytes": 3953,
+      "sha256": "85a9d9ce77d95ee5a56b85ad28bfce64d449ba91293c843fed7740dd59329e40"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/web/ApiException.java",
+      "role": "mutant",
+      "bytes": 584,
+      "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
+      "role": "mutant",
+      "bytes": 2036,
+      "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/java/com/example/dispatch/web/TicketController.java",
+      "role": "mutant",
+      "bytes": 6359,
+      "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/backend/src/main/resources/application.properties",
+      "role": "mutant",
+      "bytes": 112,
+      "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/index.html",
+      "role": "mutant",
+      "bytes": 313,
+      "sha256": "8f684bba30edd04b7a6e1c36c12eedd796ecea54ac48b7591549c8300063fb7b"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/package-lock.json",
+      "role": "mutant",
+      "bytes": 39872,
+      "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/package.json",
+      "role": "mutant",
+      "bytes": 335,
+      "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/App.vue",
+      "role": "mutant",
+      "bytes": 5253,
+      "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/api/client.js",
+      "role": "mutant",
+      "bytes": 741,
+      "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/components/FilterToolbar.vue",
+      "role": "mutant",
+      "bytes": 2194,
+      "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/components/Pager.vue",
+      "role": "mutant",
+      "bytes": 883,
+      "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/components/StatsCards.vue",
+      "role": "mutant",
+      "bytes": 1054,
+      "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/components/TicketDetail.vue",
+      "role": "mutant",
+      "bytes": 2876,
+      "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/components/TicketTable.vue",
+      "role": "mutant",
+      "bytes": 1439,
+      "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/lib/errors.js",
+      "role": "mutant",
+      "bytes": 927,
+      "sha256": "65503747a847677b494ec8b969ed0a73a240d9090207631b530a7cdb6f2a71b5"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/lib/labels.js",
+      "role": "mutant",
+      "bytes": 331,
+      "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/lib/pagination.js",
+      "role": "mutant",
+      "bytes": 472,
+      "sha256": "c18928a2032ff40379bfeb73605ea597cc333cb7ec278a840a8f2d3b261e46d9"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/main.js",
+      "role": "mutant",
+      "bytes": 209,
+      "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/styles/base.css",
+      "role": "mutant",
+      "bytes": 3942,
+      "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/styles/layout.css",
+      "role": "mutant",
+      "bytes": 901,
+      "sha256": "61ef545fb718c7c798b14a0623e8d6b15089eb9bc7df3b8b2469b2a7459e7923"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/styles/toolbar.css",
+      "role": "mutant",
+      "bytes": 270,
+      "sha256": "dcd109e1ed5c94f5ae08977f5bc56e8ab9356982e5c473ababaff24f27336dba"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/src/styles/typography.css",
+      "role": "mutant",
+      "bytes": 204,
+      "sha256": "05cd65f4fcf09d85e324b7507002233b35039769767d9681d2b623b35fc97596"
+    },
+    {
+      "path": "mutants/m1_no_idempotency/frontend/vite.config.js",
+      "role": "mutant",
+      "bytes": 268,
+      "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/MUTANT.md",
+      "role": "mutant",
+      "bytes": 1766,
+      "sha256": "7494eb772b529b421fb7f5fb6b8a8ed2402f3bc5a3e8e105f877b8d32c431aea"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/pom.xml",
+      "role": "mutant",
+      "bytes": 1404,
+      "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
+      "role": "mutant",
+      "bytes": 327,
+      "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
+      "role": "mutant",
+      "bytes": 598,
+      "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/db/Database.java",
+      "role": "mutant",
+      "bytes": 6168,
+      "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
+      "role": "mutant",
+      "bytes": 481,
+      "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
+      "role": "mutant",
+      "bytes": 563,
+      "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
+      "role": "mutant",
+      "bytes": 4119,
+      "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
+      "role": "mutant",
+      "bytes": 828,
+      "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
+      "role": "mutant",
+      "bytes": 1665,
+      "sha256": "c1f57f98dd21279bed8ad6fabe4b9255a6905b67c4384ac195dc4944f6c92b07"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/service/StatsService.java",
+      "role": "mutant",
+      "bytes": 1549,
+      "sha256": "06b95ee7b2d26b44c3a1dc2d8934a87aefff53d6d19eae3eb64a787757a38af5"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
+      "role": "mutant",
+      "bytes": 3953,
+      "sha256": "85a9d9ce77d95ee5a56b85ad28bfce64d449ba91293c843fed7740dd59329e40"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/web/ApiException.java",
+      "role": "mutant",
+      "bytes": 584,
+      "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
+      "role": "mutant",
+      "bytes": 2036,
+      "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/java/com/example/dispatch/web/TicketController.java",
+      "role": "mutant",
+      "bytes": 6359,
+      "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/backend/src/main/resources/application.properties",
+      "role": "mutant",
+      "bytes": 112,
+      "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/index.html",
+      "role": "mutant",
+      "bytes": 313,
+      "sha256": "8f684bba30edd04b7a6e1c36c12eedd796ecea54ac48b7591549c8300063fb7b"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/package-lock.json",
+      "role": "mutant",
+      "bytes": 39872,
+      "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/package.json",
+      "role": "mutant",
+      "bytes": 335,
+      "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/App.vue",
+      "role": "mutant",
+      "bytes": 5253,
+      "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/api/client.js",
+      "role": "mutant",
+      "bytes": 741,
+      "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/components/FilterToolbar.vue",
+      "role": "mutant",
+      "bytes": 2194,
+      "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/components/Pager.vue",
+      "role": "mutant",
+      "bytes": 883,
+      "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/components/StatsCards.vue",
+      "role": "mutant",
+      "bytes": 1054,
+      "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/components/TicketDetail.vue",
+      "role": "mutant",
+      "bytes": 2876,
+      "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/components/TicketTable.vue",
+      "role": "mutant",
+      "bytes": 1439,
+      "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/lib/errors.js",
+      "role": "mutant",
+      "bytes": 927,
+      "sha256": "65503747a847677b494ec8b969ed0a73a240d9090207631b530a7cdb6f2a71b5"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/lib/labels.js",
+      "role": "mutant",
+      "bytes": 331,
+      "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/lib/pagination.js",
+      "role": "mutant",
+      "bytes": 472,
+      "sha256": "c18928a2032ff40379bfeb73605ea597cc333cb7ec278a840a8f2d3b261e46d9"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/main.js",
+      "role": "mutant",
+      "bytes": 209,
+      "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/styles/base.css",
+      "role": "mutant",
+      "bytes": 3942,
+      "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/styles/layout.css",
+      "role": "mutant",
+      "bytes": 481,
+      "sha256": "d37ed8a59356d88ea599a8c8a4c9939e509f0ab4b9e3c7ce300ebdd9cb387d95"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/styles/toolbar.css",
+      "role": "mutant",
+      "bytes": 270,
+      "sha256": "dcd109e1ed5c94f5ae08977f5bc56e8ab9356982e5c473ababaff24f27336dba"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/src/styles/typography.css",
+      "role": "mutant",
+      "bytes": 204,
+      "sha256": "05cd65f4fcf09d85e324b7507002233b35039769767d9681d2b623b35fc97596"
+    },
+    {
+      "path": "mutants/m2_no_breakpoints/frontend/vite.config.js",
+      "role": "mutant",
+      "bytes": 268,
+      "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
+    },
+    {
+      "path": "variants/alt_1/ALT.md",
+      "role": "variant",
+      "bytes": 1258,
+      "sha256": "acd5b6266c73543da2c20f5cecf0d89810f5b47e2f02d6a258db17872e71b752"
+    },
+    {
+      "path": "variants/alt_1/backend/pom.xml",
+      "role": "variant",
+      "bytes": 1404,
+      "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
+      "role": "variant",
+      "bytes": 327,
+      "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
+      "role": "variant",
+      "bytes": 598,
+      "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/db/Database.java",
+      "role": "variant",
+      "bytes": 6168,
+      "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
+      "role": "variant",
+      "bytes": 481,
+      "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
+      "role": "variant",
+      "bytes": 563,
+      "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
+      "role": "variant",
+      "bytes": 4119,
+      "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
+      "role": "variant",
+      "bytes": 828,
+      "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
+      "role": "variant",
+      "bytes": 1665,
+      "sha256": "c1f57f98dd21279bed8ad6fabe4b9255a6905b67c4384ac195dc4944f6c92b07"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/service/StatsService.java",
+      "role": "variant",
+      "bytes": 2088,
+      "sha256": "d3fd3e320f6cd723e966cbfc069f2fcbc4922d0c820116e2dbe1b622cd379f24"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
+      "role": "variant",
+      "bytes": 3953,
+      "sha256": "85a9d9ce77d95ee5a56b85ad28bfce64d449ba91293c843fed7740dd59329e40"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/web/ApiException.java",
+      "role": "variant",
+      "bytes": 584,
+      "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
+      "role": "variant",
+      "bytes": 2036,
+      "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/java/com/example/dispatch/web/TicketController.java",
+      "role": "variant",
+      "bytes": 6359,
+      "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
+    },
+    {
+      "path": "variants/alt_1/backend/src/main/resources/application.properties",
+      "role": "variant",
+      "bytes": 112,
+      "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
+    },
+    {
+      "path": "variants/alt_1/frontend/index.html",
+      "role": "variant",
+      "bytes": 313,
+      "sha256": "8f684bba30edd04b7a6e1c36c12eedd796ecea54ac48b7591549c8300063fb7b"
+    },
+    {
+      "path": "variants/alt_1/frontend/package-lock.json",
+      "role": "variant",
+      "bytes": 39872,
+      "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
+    },
+    {
+      "path": "variants/alt_1/frontend/package.json",
+      "role": "variant",
+      "bytes": 335,
+      "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/App.vue",
+      "role": "variant",
+      "bytes": 5253,
+      "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/api/client.js",
+      "role": "variant",
+      "bytes": 741,
+      "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/components/FilterToolbar.vue",
+      "role": "variant",
+      "bytes": 2194,
+      "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/components/Pager.vue",
+      "role": "variant",
+      "bytes": 883,
+      "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/components/StatsCards.vue",
+      "role": "variant",
+      "bytes": 1054,
+      "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/components/TicketDetail.vue",
+      "role": "variant",
+      "bytes": 2876,
+      "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/components/TicketTable.vue",
+      "role": "variant",
+      "bytes": 1439,
+      "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/lib/errors.js",
+      "role": "variant",
+      "bytes": 927,
+      "sha256": "65503747a847677b494ec8b969ed0a73a240d9090207631b530a7cdb6f2a71b5"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/lib/labels.js",
+      "role": "variant",
+      "bytes": 331,
+      "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/lib/pagination.js",
+      "role": "variant",
+      "bytes": 545,
+      "sha256": "c6bceee83c5e1f3ed914c0a9def817b3dea588775684f85a965708ab3c93716f"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/main.js",
+      "role": "variant",
+      "bytes": 209,
+      "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/styles/base.css",
+      "role": "variant",
+      "bytes": 3942,
+      "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/styles/layout.css",
+      "role": "variant",
+      "bytes": 901,
+      "sha256": "61ef545fb718c7c798b14a0623e8d6b15089eb9bc7df3b8b2469b2a7459e7923"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/styles/toolbar.css",
+      "role": "variant",
+      "bytes": 270,
+      "sha256": "dcd109e1ed5c94f5ae08977f5bc56e8ab9356982e5c473ababaff24f27336dba"
+    },
+    {
+      "path": "variants/alt_1/frontend/src/styles/typography.css",
+      "role": "variant",
+      "bytes": 204,
+      "sha256": "05cd65f4fcf09d85e324b7507002233b35039769767d9681d2b623b35fc97596"
+    },
+    {
+      "path": "variants/alt_1/frontend/vite.config.js",
+      "role": "variant",
+      "bytes": 268,
+      "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
+    },
+    {
+      "path": "variants/alt_2/ALT.md",
+      "role": "variant",
+      "bytes": 1467,
+      "sha256": "fd0a285c7ac18f7ed911e7002a8ec788a90740a6512101a65ef790806d614d10"
+    },
+    {
+      "path": "variants/alt_2/backend/pom.xml",
+      "role": "variant",
+      "bytes": 1404,
+      "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
+      "role": "variant",
+      "bytes": 327,
+      "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
+      "role": "variant",
+      "bytes": 598,
+      "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/db/Database.java",
+      "role": "variant",
+      "bytes": 6168,
+      "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
+      "role": "variant",
+      "bytes": 481,
+      "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
+      "role": "variant",
+      "bytes": 563,
+      "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
+      "role": "variant",
+      "bytes": 4119,
+      "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
+      "role": "variant",
+      "bytes": 828,
+      "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
+      "role": "variant",
+      "bytes": 1665,
+      "sha256": "c1f57f98dd21279bed8ad6fabe4b9255a6905b67c4384ac195dc4944f6c92b07"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/service/StatsService.java",
+      "role": "variant",
+      "bytes": 1549,
+      "sha256": "06b95ee7b2d26b44c3a1dc2d8934a87aefff53d6d19eae3eb64a787757a38af5"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
+      "role": "variant",
+      "bytes": 3926,
+      "sha256": "b7b7de21168c4d51c5d8815c9c893527abe1dacb5a3c8a01df27fa558032c6ee"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/web/ApiException.java",
+      "role": "variant",
+      "bytes": 584,
+      "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
+      "role": "variant",
+      "bytes": 2036,
+      "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/java/com/example/dispatch/web/TicketController.java",
+      "role": "variant",
+      "bytes": 6359,
+      "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
+    },
+    {
+      "path": "variants/alt_2/backend/src/main/resources/application.properties",
+      "role": "variant",
+      "bytes": 112,
+      "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
+    },
+    {
+      "path": "variants/alt_2/frontend/index.html",
+      "role": "variant",
+      "bytes": 313,
+      "sha256": "8f684bba30edd04b7a6e1c36c12eedd796ecea54ac48b7591549c8300063fb7b"
+    },
+    {
+      "path": "variants/alt_2/frontend/package-lock.json",
+      "role": "variant",
+      "bytes": 39872,
+      "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
+    },
+    {
+      "path": "variants/alt_2/frontend/package.json",
+      "role": "variant",
+      "bytes": 335,
+      "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/App.vue",
+      "role": "variant",
+      "bytes": 5253,
+      "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/api/client.js",
+      "role": "variant",
+      "bytes": 741,
+      "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/components/FilterToolbar.vue",
+      "role": "variant",
+      "bytes": 2194,
+      "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/components/Pager.vue",
+      "role": "variant",
+      "bytes": 883,
+      "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/components/StatsCards.vue",
+      "role": "variant",
+      "bytes": 1054,
+      "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/components/TicketDetail.vue",
+      "role": "variant",
+      "bytes": 2876,
+      "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/components/TicketTable.vue",
+      "role": "variant",
+      "bytes": 1439,
+      "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/lib/errors.js",
+      "role": "variant",
+      "bytes": 902,
+      "sha256": "ac59f6bb018bc410de5e5443486364854438113a6f3a7689dcb99dd4b83b2358"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/lib/labels.js",
+      "role": "variant",
+      "bytes": 331,
+      "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/lib/pagination.js",
+      "role": "variant",
+      "bytes": 472,
+      "sha256": "c18928a2032ff40379bfeb73605ea597cc333cb7ec278a840a8f2d3b261e46d9"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/main.js",
+      "role": "variant",
+      "bytes": 209,
+      "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/styles/base.css",
+      "role": "variant",
+      "bytes": 3942,
+      "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/styles/layout.css",
+      "role": "variant",
+      "bytes": 901,
+      "sha256": "61ef545fb718c7c798b14a0623e8d6b15089eb9bc7df3b8b2469b2a7459e7923"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/styles/toolbar.css",
+      "role": "variant",
+      "bytes": 270,
+      "sha256": "dcd109e1ed5c94f5ae08977f5bc56e8ab9356982e5c473ababaff24f27336dba"
+    },
+    {
+      "path": "variants/alt_2/frontend/src/styles/typography.css",
+      "role": "variant",
+      "bytes": 204,
+      "sha256": "05cd65f4fcf09d85e324b7507002233b35039769767d9681d2b623b35fc97596"
+    },
+    {
+      "path": "variants/alt_2/frontend/vite.config.js",
+      "role": "variant",
+      "bytes": 268,
+      "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
+    },
+    {
+      "path": "variants/alt_3/ALT.md",
+      "role": "variant",
+      "bytes": 1326,
+      "sha256": "f2b8cf2e427a42b0b30cdcfc79cfc210f4f0458784af1ce39d7416eb46396944"
+    },
+    {
+      "path": "variants/alt_3/backend/pom.xml",
+      "role": "variant",
+      "bytes": 1404,
+      "sha256": "178bfb6dcf0fa31e196daefa16494ea16b9a1f1c6e47b9943732a6b44046e4ea"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/DispatchApplication.java",
+      "role": "variant",
+      "bytes": 327,
+      "sha256": "4cbd6718b63bf9b5a0228e3d31bff7abb0d2f642397628bba4d8b97939d5fc2c"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/config/WebConfig.java",
+      "role": "variant",
+      "bytes": 598,
+      "sha256": "875768c8ea34c35950b3922fc05336882788a00c1bbe05f215be05045146c6c9"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/db/Database.java",
+      "role": "variant",
+      "bytes": 6168,
+      "sha256": "4d2efcb75fd964ce3f76c1b1a8848c22893d4f333f28c273818a85fa434b9a71"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/domain/HistoryRecord.java",
+      "role": "variant",
+      "bytes": 481,
+      "sha256": "dad9d2b2a10821c3c955bf1ad35118d3130a0073f6f11b755340400130db863c"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/domain/Ticket.java",
+      "role": "variant",
+      "bytes": 563,
+      "sha256": "dd9722fc98fc44cb7b3fec0b064b4395c9e5be50dac98fbebbafcdb40f50530c"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/repo/TicketRepository.java",
+      "role": "variant",
+      "bytes": 4119,
+      "sha256": "0adfbddeb787002a06d8c0fac82db9bd98a8f152ee2153724431921dea08fa6a"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/service/Fingerprints.java",
+      "role": "variant",
+      "bytes": 828,
+      "sha256": "28e4d6b943fdd2ee0b649ba58459debecb50fc768aa2226db12d3a8c3280b0f3"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/service/IdempotencyService.java",
+      "role": "variant",
+      "bytes": 1665,
+      "sha256": "c1f57f98dd21279bed8ad6fabe4b9255a6905b67c4384ac195dc4944f6c92b07"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/service/StatsService.java",
+      "role": "variant",
+      "bytes": 1549,
+      "sha256": "06b95ee7b2d26b44c3a1dc2d8934a87aefff53d6d19eae3eb64a787757a38af5"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/service/TicketQueryService.java",
+      "role": "variant",
+      "bytes": 3953,
+      "sha256": "85a9d9ce77d95ee5a56b85ad28bfce64d449ba91293c843fed7740dd59329e40"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/web/ApiException.java",
+      "role": "variant",
+      "bytes": 584,
+      "sha256": "568534986590b63e8c54647077c82ecd2aec3973bf7013fd9b6d0bbf4ecd35b3"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/web/ErrorHandler.java",
+      "role": "variant",
+      "bytes": 2036,
+      "sha256": "b5e68b86d9b99969bbdc5a51180d035d42d5fbdaf8957093e9cc46ccc46c7782"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/java/com/example/dispatch/web/TicketController.java",
+      "role": "variant",
+      "bytes": 6359,
+      "sha256": "e898ccf98829604016cff2fb1c31f78fe23fb5d4280f88b2ff8174b94133d16c"
+    },
+    {
+      "path": "variants/alt_3/backend/src/main/resources/application.properties",
+      "role": "variant",
+      "bytes": 112,
+      "sha256": "8b3d503d750cac001e79f7f34c060325249bdb97f1b27de102e3d012132519af"
+    },
+    {
+      "path": "variants/alt_3/frontend/index.html",
+      "role": "variant",
+      "bytes": 313,
+      "sha256": "8f684bba30edd04b7a6e1c36c12eedd796ecea54ac48b7591549c8300063fb7b"
+    },
+    {
+      "path": "variants/alt_3/frontend/package-lock.json",
+      "role": "variant",
+      "bytes": 39872,
+      "sha256": "bfa62c911ab6e934c338ce3dfc2cad48e679c87d464a72c00f879085a3e5b923"
+    },
+    {
+      "path": "variants/alt_3/frontend/package.json",
+      "role": "variant",
+      "bytes": 335,
+      "sha256": "b34427331c1e1db4ad263bcca08607949c28a93e37d074ebbb2b5b497598380b"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/App.vue",
+      "role": "variant",
+      "bytes": 5253,
+      "sha256": "220f36611bf2d56df7ac2f6cbae206393195854af26dd4ba73e2a588b910aaf0"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/api/client.js",
+      "role": "variant",
+      "bytes": 741,
+      "sha256": "26f108e17b20927e1870dc911cc3157e0e87c3237b6a4bd8b4df99d18e5a88cd"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/components/FilterToolbar.vue",
+      "role": "variant",
+      "bytes": 2194,
+      "sha256": "d8bdadf369d5a0b3fc7ffd9bf3d0768ee38590fb270a7967723c7e7856c063ad"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/components/Pager.vue",
+      "role": "variant",
+      "bytes": 883,
+      "sha256": "7de62e14ed5bb35c520803011cc9b4528b20f85a90cf53f3cff2a3e2684fddfc"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/components/StatsCards.vue",
+      "role": "variant",
+      "bytes": 1054,
+      "sha256": "5ac50b83b657d6526fd81e03bb7a9e29302b1b6ccbb8a5627fa27b481f015496"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/components/TicketDetail.vue",
+      "role": "variant",
+      "bytes": 2876,
+      "sha256": "931773634808ece0c161eed78f8142590a67d6b001b84b3a294654cba9f14277"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/components/TicketTable.vue",
+      "role": "variant",
+      "bytes": 1439,
+      "sha256": "5bff3b4908288ed1195a7f43988c9b2f8529fd7745af1df37bda61e57ec30b43"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/lib/errors.js",
+      "role": "variant",
+      "bytes": 927,
+      "sha256": "65503747a847677b494ec8b969ed0a73a240d9090207631b530a7cdb6f2a71b5"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/lib/labels.js",
+      "role": "variant",
+      "bytes": 331,
+      "sha256": "1ac5fd16abee78c685336bcecaa11fcfa1f36aa3ab2479be0f45547f3c6af17d"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/lib/pagination.js",
+      "role": "variant",
+      "bytes": 472,
+      "sha256": "c18928a2032ff40379bfeb73605ea597cc333cb7ec278a840a8f2d3b261e46d9"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/main.js",
+      "role": "variant",
+      "bytes": 209,
+      "sha256": "67587fd69b9975bfd048898d5ab37f553f9f425d168e898863ea98a267e25fc0"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/styles/base.css",
+      "role": "variant",
+      "bytes": 3942,
+      "sha256": "fd6dc7e11b2134bf0368e2dadab8e738b5ab97a6456383b2f8a55617c57114db"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/styles/layout.css",
+      "role": "variant",
+      "bytes": 1217,
+      "sha256": "32ab52d4d36dacfae7c6d92c3820b67ccc4f84e373afa505e2b28a9f95b94e34"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/styles/toolbar.css",
+      "role": "variant",
+      "bytes": 270,
+      "sha256": "dcd109e1ed5c94f5ae08977f5bc56e8ab9356982e5c473ababaff24f27336dba"
+    },
+    {
+      "path": "variants/alt_3/frontend/src/styles/typography.css",
+      "role": "variant",
+      "bytes": 204,
+      "sha256": "05cd65f4fcf09d85e324b7507002233b35039769767d9681d2b623b35fc97596"
+    },
+    {
+      "path": "variants/alt_3/frontend/vite.config.js",
+      "role": "variant",
+      "bytes": 268,
+      "sha256": "dbfee5cda360d4271cf8f2f7beee3d1e78adfa4b89d4f1251832e09cd5a2789a"
+    },
+    {
+      "path": "verify_sources.py",
+      "role": "meta",
+      "bytes": 4606,
+      "sha256": "d907bd456c34b91f63c45e54af06312a6c0c0720cca1bf9ffd960eece855ec72"
+    }
+  ]
 }

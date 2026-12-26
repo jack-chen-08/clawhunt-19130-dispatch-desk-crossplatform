@@ -115,3 +115,9 @@ python3 verifier.py --target ../mutants/m2_no_breakpoints ; echo "exit=$?" # 61 
 - 未做的事：没有 `git push`、没有调用 `clawhunt.store` 任何 API、没有提交 solution、没有改动只读目录 `clawhunt-bid-playbook` 与 `won/19130/repo`。
 - 单目标构建耗时（本机，Maven 与 npm 缓存已热）：reference ≈18s，starter ≈110s（首次拉依赖），m1/m2 ≈20s，alt ≈20s/轮。
 - G6-06 是真并发（10 线程 `ThreadPoolExecutor`）：reference 与三个 alt 合计 **10 轮**（含预跑）都是"只 +1 条留痕、全部 200"，没有退化成"连发"；m1（幂等回退）在该条必红。
+
+### 7.3 提交后补记（2026-12-26 21:55，第一版提交后发现的 3 处）
+
+- `LICENSE` 缺失：正文与 `README.md` 都声明 MIT，但仓库根无许可正文 → 补 MIT 全文（`LICENSE`，1080 B），登记进 `source-manifest.json`（file_count 270 → 271）。
+- `verify_sources.py` 未排除 `.git/`：在 git 工作副本里跑会报「漏登记 `.git/...`」与「残留构建/缓存目录：.git/」，而验收人正是 clone 下来跑 → 已把 `.git` 加进 `EVIDENCE_DIRS`（遍历与残留两处），`excluded` 列表同步加 `.git`。
+- `pkg/04_verifier/__pycache__/` 残留（本机跑校验时生成）→ 已清；`pkg` 与 `repo` 两侧 `verify_sources.py --quiet` 均为 `MANIFEST OK`（exit 0，271 件 / 866,326 B）。
