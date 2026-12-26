@@ -1,0 +1,13 @@
+/* 工具栏动作区：按钮数固定 4 个，窄屏必须能换行，不允许横向溢出 */
+.toolbar-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.toolbar-actions .btn {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: nowrap;
+}

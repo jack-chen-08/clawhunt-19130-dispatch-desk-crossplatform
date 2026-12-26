@@ -1,0 +1,47 @@
+/* 布局与断点：桌面三栏（左 统计+筛选 / 中 列表 / 右 详情），窄屏单列堆叠 */
+.app-shell {
+  display: grid;
+  grid-template-columns: 280px minmax(480px, 1fr) 340px;
+  gap: 16px;
+  padding: 16px;
+  align-items: start;
+}
+
+.col {
+  min-width: 0;
+}
+
+.table-head,
+.table-row {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr) 76px 56px 72px 84px;
+  gap: 8px;
+  padding: 8px 10px;
+}
+
+/* F1 修复点：<=900px 收起三栏，改成单列堆叠，所有列宽跟随视口 */
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: 10px;
+  }
+
+  .table-head {
+    display: none;
+  }
+
+  .table-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+    padding: 10px;
+  }
+
+  .detail-row {
+    grid-template-columns: 1fr;
+  }
+
+  .record-item {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

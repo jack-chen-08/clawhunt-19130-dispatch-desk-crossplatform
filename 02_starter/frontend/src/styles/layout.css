@@ -1,0 +1,21 @@
+/* 布局：桌面三栏（左 统计+筛选 / 中 列表 / 右 详情）
+   F1：只写了桌面固定列宽，没有任何 @media 断点，窄屏必然横向溢出 */
+.app-shell {
+  display: grid;
+  grid-template-columns: 280px minmax(480px, 1fr) 340px;
+  gap: 16px;
+  padding: 16px;
+  align-items: start;
+}
+
+.col {
+  min-width: 0;
+}
+
+.table-head,
+.table-row {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr) 76px 56px 72px 84px;
+  gap: 8px;
+  padding: 8px 10px;
+}

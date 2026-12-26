@@ -1,0 +1,63 @@
+# target: variants/alt_1
+# cmd: cd 04_verifier && python3 verifier.py --target ../variants/alt_1 --report /tmp/vlogs_19130/alt1
+# date -Is: 2026-12-26T20:12:52+08:00
+========================================================================
+verifier 19130 | target=/home/ubuntuuser/work/b5/won/19130/pkg/variants/alt_1
+logs=/tmp/vlogs_19130/alt1
+========================================================================
+build: backend=True (/home/ubuntuuser/work/b5/won/19130/pkg/variants/alt_1/backend/target/dispatch-desk.jar) frontend=True (/home/ubuntuuser/work/b5/won/19130/pkg/variants/alt_1/frontend/dist)
+PASS G1-01 | 健康检查 /api/health 返回 200 且 ticketCount=40
+PASS G1-02 | 默认分页 page=0/size=10/total=40/totalPages=4
+PASS G1-03 | page=3&size=10 返回 10 条且与首页无重叠
+PASS G1-04 | 全量扫页 40 条、编号唯一且形如 WO-###
+PASS G1-05 | status=open 过滤：total=14 且每条状态均为 open
+PASS G1-06 | category=plumbing 过滤：total 与数据集自算一致
+PASS G1-07 | status+category 组合过滤等于两个条件交集
+PASS G1-08 | 非法枚举 status=zzz → 422 + VALIDATION_FAILED
+PASS G1-09 | size=99 被截断到上限 20（不 422、不返回 40 条）
+PASS G1-10 | page=99 越界 → 200 + 空 items + total 仍为 40
+PASS G1-11 | 详情接口返回 200、字段齐全且 records 为数组
+PASS G1-12 | 未知工单 WO-999 → 404 + 嵌套信封 error.code=NOT_FOUND
+PASS G1-13 | 默认排序（不传 sort）= 优先级高→低、同级按编号升序
+PASS G1-14 | sort=id_asc 结果严格按编号升序
+PASS G1-15 | sort=created_desc 按创建时间倒序（完整 20 条单调不增）
+PASS G1-16 | 非法 sort=zzz → 422 + VALIDATION_FAILED
+PASS G2-01 | /api/stats total=40
+PASS G2-02 | byStatus 与数据集实际分布一致（14/12/7/7）
+PASS G2-03 | byStatus 各状态计数之和等于 total
+PASS G2-04 | byPriority 与数据集一致（8/16/16）且合计等于 total
+PASS G2-05 | unassigned 等于 dataset 中无 assignee 的条数（14）
+PASS G2-06 | completionRate = done/total（不是 done/未完成+处理中）
+PASS G2-07 | 列表项字段未回退（含 building/unit/createdAt）且不带 records
+PASS G2-08 | 既有留痕 records 形状 {id,action,value,at} 未回退
+PASS G6-01 | 同 key 同 body 连发两次改派：两次均 200 且 records 只 +1
+PASS G6-02 | 重放响应与首次一致（仍是同一份结果，不是再改派一次）
+PASS G6-03 | 同 key 不同 body → 409 + IDEMPOTENCY_CONFLICT（不覆盖首次结果）
+PASS G6-04 | 不带 Idempotency-Key 时不做去重（两次都记两条）
+PASS G6-05 | 状态流转同 key 两次（assigned→working）只留一条留痕
+PASS G3-01 | [1280×800] 页面无横向滚动（scrollWidth<=innerWidth<=1280）
+PASS G3-02 | [1280×800] 工具栏 4 个按钮 is_visible 且 bounding_box 完整落在视口内
+PASS G3-03 | [1280×800] 统计卡与详情面板 is_visible 且尺寸非零
+PASS G3-04 | viewport meta 声明 width=device-width（不是写死固定宽度）
+PASS G3-09 | [1280×800] 长标题在单元格内折行，不越界不压住右侧详情面板
+PASS G3-05 | [375×667] 页面无横向滚动（scrollWidth<=innerWidth<=375）
+PASS G3-06 | [375×667] 工具栏 4 个按钮 is_visible 且都在视口内（可换行，不溢出）
+PASS G3-07 | [375×667] 统计卡 is_visible 且右边界不溢出视口
+PASS G3-08 | [375×667] 上一页/下一页 is_visible 且在视口内
+PASS G4-01 | 首屏 DOMContentLoaded < 2000ms
+PASS G4-02 | 首屏渲染 6 条工单（与 PAGE_SIZE 一致）
+PASS G4-03 | 首屏行序 = REST page=0&size=6 的顺序（UI 页码未被多加 1）
+PASS G4-04 | 分页信息显示「共 40 条」与「1 / 7」
+PASS G4-05 | 点「下一页」后行序 = REST page=1&size=6
+PASS G4-06 | 点「下一页」后分页信息变「2 / 7」
+PASS G4-07 | 选「待派单」筛选：行序与条数 = REST 同条件第一页，且状态列显示待派单
+PASS G4-08 | 点「重置筛选」回到第一页且分页信息回到「1 / 7」
+PASS G4-09 | 点首行标题后详情面板标题与该工单一致
+PASS G5-01 | 路由到不存在的 WO-999 → 横幅提示可见且含状态码 404
+PASS G5-02 | 对已完成工单点改派（后端 409）→ 横幅含状态码 409
+PASS G5-03 | 维修工编号留空点改派（后端 422）→ 横幅含状态码 422
+PASS G5-04 | 改成合法维修工点改派 → 成功（状态变已派单）且错误横幅消失
+
+51 passed / 0 failed
+# exit: 0
+# date -Is: 2026-12-26T20:13:07+08:00

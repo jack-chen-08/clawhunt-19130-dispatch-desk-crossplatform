@@ -1,0 +1,6 @@
+/* 工单标题：种子数据里有 40 字以上的长标题
+   F3：强制不换行且不裁剪，长标题会把整行撑出文档宽度 */
+.ticket-title {
+  white-space: nowrap;
+  overflow: visible;
+}

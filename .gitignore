@@ -1,0 +1,11 @@
+node_modules/
+target/
+dist/
+.idea/
+*.iml
+__pycache__/
+*.pyc
+.DS_Store
+.vite/
+verifier_logs/
+*.log

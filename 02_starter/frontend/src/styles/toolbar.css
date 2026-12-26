@@ -1,0 +1,14 @@
+/* 工具栏动作区：4 个按钮排成一行
+   F2：不换行 + 固定最小宽度，窄屏按钮会溢出到视口外 */
+.toolbar-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: nowrap;
+  overflow: visible;
+  margin-top: 10px;
+}
+
+.toolbar-actions .btn {
+  flex: 0 0 auto;
+  min-width: 104px;
+}
