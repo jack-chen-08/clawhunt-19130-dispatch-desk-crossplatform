@@ -11,7 +11,7 @@
 
 ## 期望结果
 
-- `python3 verifier.py --target ../variants/alt_1` → **51 passed / 0 failed，exit 0**
+- `python3 verifier.py --target ../variants/alt_1` → **64 passed / 0 failed，exit 0**
 
 ## 它证明什么
 
@@ -22,5 +22,5 @@ AC4「不同正确实现均通过」：验收器对统计口径只断言契约�
 ## 实测（本机，原始输出见 `evidence/verifier_alt1.txt`）
 
 ```
-51 passed / 0 failed    exit 0
+64 passed / 0 failed    exit 0
 ```

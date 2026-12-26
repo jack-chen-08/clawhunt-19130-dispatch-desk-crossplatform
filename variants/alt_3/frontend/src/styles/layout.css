@@ -1,0 +1,67 @@
+/* alt_3：断点语义与参考解相同，但写法整换一套（flex 三栏 + em 断点）。
+   桌面：左 280px / 中 弹性 / 右 340px；<=56.25em（=900px）单列堆叠。 */
+.app-shell {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  padding: 16px;
+  align-items: flex-start;
+}
+
+.app-shell > .col {
+  min-width: 0;
+}
+
+.app-shell > .col-left {
+  flex: 0 0 280px;
+}
+
+.app-shell > .col-center {
+  flex: 1 1 480px;
+}
+
+.app-shell > .col-right {
+  flex: 0 0 340px;
+}
+
+.table-head,
+.table-row {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr) 76px 56px 72px 84px;
+  gap: 8px;
+  padding: 8px 10px;
+}
+
+/* 与参考解的 @media (max-width: 900px) 等价：900 / 16 = 56.25em */
+@media screen and (max-width: 56.25em) {
+  .app-shell {
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+  }
+
+  .app-shell > .col-left,
+  .app-shell > .col-center,
+  .app-shell > .col-right {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+
+  .table-head {
+    display: none;
+  }
+
+  .table-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+    padding: 10px;
+  }
+
+  .detail-row {
+    grid-template-columns: 1fr;
+  }
+
+  .record-item {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -21,15 +21,18 @@ import urllib.request
 class Recorder:
     """收集 PASS/FAIL 行，最后打印 N passed / M failed。"""
 
-    def __init__(self):
+    def __init__(self, expected_ids=None):
         self.rows = []
+        # 期望清单 = 全部断言编号；用于末了核对「该跑的到底跑了没有」
+        self.expected_ids = list(expected_ids or [])
 
     def check(self, cid, name, ok, detail=""):
         ok = bool(ok)
-        self.rows.append({"id": cid, "name": name, "ok": ok, "detail": str(detail)[:300]})
+        # 逐条详情完整留给 --json（终端行只截 200 字，避免刷屏）
+        self.rows.append({"id": cid, "name": name, "ok": ok, "detail": str(detail)[:1500]})
         line = ("PASS " if ok else "FAIL ") + cid + " | " + name
         if detail and not ok:
-            line += " | " + str(detail)[:300]
+            line += " | " + str(detail)[:200]
         print(line, flush=True)
         return ok
 
@@ -44,7 +47,18 @@ class Recorder:
     def summary(self):
         passed = sum(1 for r in self.rows if r["ok"])
         failed = len(self.rows) - passed
+        executed = [r["id"] for r in self.rows]
+        seen = set(executed)
         print("")
+        # 覆盖面自证：期望条数（由各组的编号清单累加算出）vs 实际记录的条数
+        print("expected=%d recorded=%d" % (len(self.expected_ids), len(executed)), flush=True)
+        if self.expected_ids:
+            missing = [cid for cid in self.expected_ids if cid not in seen]
+            extra = [cid for cid in executed if cid not in set(self.expected_ids)]
+            if missing:
+                print("未执行断言（漏跑）：%s" % " ".join(missing), flush=True)
+            if extra:
+                print("未登记断言（清单外）：%s" % " ".join(extra), flush=True)
         print("%d passed / %d failed" % (passed, failed), flush=True)
         return passed, failed
 
@@ -64,11 +78,17 @@ def _parse(raw):
         return raw
 
 
-def http(method, url, body=None, headers=None, timeout=20):
-    """返回 (status, parsed_body)；网络层异常时返回 (0, 错误文本)。"""
+def http(method, url, body=None, headers=None, timeout=20, raw_body=None):
+    """返回 (status, parsed_body)；网络层异常时返回 (0, 错误文本)。
+
+    raw_body 用于发送**故意畸形**的报文（验 400 信封），与 body 互斥。
+    """
     data = None
     head = {}
-    if body is not None:
+    if raw_body is not None:
+        data = raw_body.encode("utf-8")
+        head["Content-Type"] = "application/json"
+    elif body is not None:
         data = json.dumps(body).encode("utf-8")
         head["Content-Type"] = "application/json"
     if headers:
@@ -90,6 +110,26 @@ def get(base, path):
 def post(base, path, body, key=None):
     headers = {"Idempotency-Key": key} if key else None
     return http("POST", base + path, body=body, headers=headers)
+
+
+def post_raw(base, path, raw_body, key=None):
+    """发畸形报文（非 JSON 文本）到指定路径，用于验 400 统一信封。"""
+    headers = {"Idempotency-Key": key} if key else None
+    return http("POST", base + path, raw_body=raw_body, headers=headers)
+
+
+def delete_req(base, path, key=None):
+    """对只支持 GET/POST 的路径发 DELETE，用于验 405 统一信封。"""
+    headers = {"Idempotency-Key": key} if key else None
+    return http("DELETE", base + path, headers=headers)
+
+
+def short(seq, n=6):
+    """详情里给长列表用：只留前 n 个 + 总数，避免详情写成千字长文。"""
+    items = list(seq)
+    if len(items) <= n:
+        return str(items)
+    return "%s …(共 %d 项)" % (str(items[:n]), len(items))
 
 
 # --------------------------------------------------------------------------
@@ -231,6 +271,19 @@ def wait_text(page, selector, needle, timeout=6000):
             "([sel, needle]) => { const e = document.querySelector(sel);"
             " return !!e && e.textContent.includes(needle); }",
             arg=[selector, needle], timeout=timeout)
+        return True, text_of(page, selector)
+    except Exception:  # noqa: BLE001
+        return False, text_of(page, selector)
+
+
+def wait_re(page, selector, pattern, timeout=6000, ignore_case=False):
+    """等某元素文本匹配正则；返回 (ok, 当前文本)。比子串匹配更抗改词。"""
+    try:
+        page.wait_for_function(
+            "([sel, pat, ic]) => { const e = document.querySelector(sel);"
+            " if (!e) return false;"
+            " return new RegExp(pat, ic ? 'i' : '').test(e.textContent.trim()); }",
+            arg=[selector, pattern, bool(ignore_case)], timeout=timeout)
         return True, text_of(page, selector)
     except Exception:  # noqa: BLE001
         return False, text_of(page, selector)

@@ -32,6 +32,7 @@ public class TicketController {
     @GetMapping("/api/health")
     public Map<String, Object> health() {
         Map<String, Object> out = new LinkedHashMap<>();
+        out.put("ok", true);
         out.put("status", "ok");
         out.put("service", "dispatch-desk-api");
         out.put("ticketCount", repo.all().size());
@@ -74,7 +75,7 @@ public class TicketController {
     }
 
     @PostMapping("/api/tickets/{id}/assign")
-    public Ticket assign(@PathVariable String id,
+    public synchronized Ticket assign(@PathVariable String id,
                          @RequestBody(required = false) Map<String, Object> body,
                          @RequestHeader(value = "Idempotency-Key", required = false) String key) {
         String assignee = text(body, "assignee");
@@ -103,7 +104,7 @@ public class TicketController {
     }
 
     @PostMapping("/api/tickets/{id}/status")
-    public Ticket changeStatus(@PathVariable String id,
+    public synchronized Ticket changeStatus(@PathVariable String id,
                                @RequestBody(required = false) Map<String, Object> body,
                                @RequestHeader(value = "Idempotency-Key", required = false) String key) {
         String next = text(body, "status");

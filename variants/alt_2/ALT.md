@@ -11,7 +11,7 @@
 
 ## 期望结果
 
-- `python3 verifier.py --target ../variants/alt_2` → **51 passed / 0 failed，exit 0**
+- `python3 verifier.py --target ../variants/alt_2` → **64 passed / 0 failed，exit 0**
 
 ## 它证明什么
 
@@ -25,5 +25,5 @@
 ## 实测（本机，原始输出见 `evidence/verifier_alt2.txt`）
 
 ```
-51 passed / 0 failed    exit 0
+64 passed / 0 failed    exit 0
 ```

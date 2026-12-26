@@ -1,0 +1,6 @@
+/* 工单标题：种子数据里有 40 字以上的长标题，必须允许折行，不能撑破右侧列 */
+.ticket-title {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}

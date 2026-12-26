@@ -14,9 +14,9 @@
 ## 期望结果
 
 - `python3 verifier.py --target ../mutants/m2_no_breakpoints` → **exit 1**
-- 失败项必须**全部落在 G3 跨端组**：`G3-05`（375×667 页面横向溢出，实测 `scrollWidth≈1148 > innerWidth=375`）、`G3-08`（375 宽下上一页/下一页被挤出视口）
+- 失败项必须**全部落在 G3 跨端组**：`G3-05`（375×667 页面横向溢出，实测 `scrollWidth≈1148 > innerWidth=375`）、`G3-08`（375 宽下上一页/下一页被挤出视口）、`G3-09`（单列堆叠不成立：375 宽下统计卡仍只有 280px 宽，详情面板没有排到它下方占满整列）
 - `G3-06`（工具栏按钮在视口内）在本 mutant 上应当**通过**：因为 `toolbar.css` 已经是可换行的修复版，按钮组在 280px 侧栏内自动换行 —— 这条区分了 F1 与 F2 两个缺陷
-- 其它 49 条断言必须全绿
+- 其它 61 条断言必须全绿
 
 ## 它证伪的是什么
 
@@ -26,6 +26,6 @@
 ## 实测（本机，原始输出见 `evidence/verifier_m2.txt`）
 
 ```
-49 passed / 2 failed    exit 1
-FAIL G3-05（scrollWidth=1148 innerWidth=375）/ G3-08（prev.x=312, next.x≈502）
+61 passed / 3 failed    exit 1
+FAIL G3-05（scrollWidth=1148 innerWidth=375）/ G3-08（prev.x=312, next.x≈502）/ G3-09（stats 宽 280）
 ```
